@@ -1,0 +1,16 @@
+{
+  "name": "odoo-mcp",
+  "version": "1.0.0",
+  "description": "Odoo Community MCP Server for AI Employee Vault — Gold Tier",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "axios": "latest"
+  },
+  "keywords": ["odoo", "mcp", "accounting", "erp"],
+  "license": "MIT"
+}

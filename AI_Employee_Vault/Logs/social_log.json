@@ -1,0 +1,401 @@
+{
+  "log_type": "social_media",
+  "last_updated": "2026-03-08T21:50:51Z",
+  "entries": [
+    {
+      "timestamp": "2026-03-06T09:01:53Z",
+      "platform": "facebook",
+      "event": "dry_run_post",
+      "content_preview": "Hello from Gold Tier test\\!",
+      "result": {
+        "success": true,
+        "platform": "facebook",
+        "dry_run": true,
+        "would_post": "Hello from Gold Tier test\\!",
+        "image": null
+      }
+    },
+    {
+      "timestamp": "2026-03-06T09:01:53Z",
+      "platform": "instagram",
+      "event": "dry_run_post",
+      "content_preview": "Gold Tier IG test",
+      "result": {
+        "success": true,
+        "platform": "instagram",
+        "dry_run": true,
+        "would_post": "Gold Tier IG test",
+        "image": "https://example.com/img.jpg"
+      }
+    },
+    {
+      "timestamp": "2026-03-06T09:01:53Z",
+      "platform": "both",
+      "event": "post_scheduled",
+      "content_preview": "Launch day announcement\\!",
+      "result": {
+        "draft_file": "DRAFT_both_20260306_090153.md",
+        "approval_file": "SOCIAL_both_20260306_090153.md",
+        "scheduled_time": "2026-03-10T09:00:00Z"
+      }
+    },
+    {
+      "timestamp": "2026-03-06T09:54:56Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "Gold Tier Twitter test tweet\\!",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "Gold Tier Twitter test tweet\\!",
+        "original_length": 30,
+        "truncated": false
+      }
+    },
+    {
+      "timestamp": "2026-03-06T09:54:56Z",
+      "platform": "twitter",
+      "event": "dry_run_thread",
+      "content_preview": "Thread of 3 tweets",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "count": 3,
+        "tweets": [
+          "Tweet 1 of thread",
+          "Tweet 2 reply",
+          "Tweet 3 finale"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-06T09:54:56Z",
+      "platform": "twitter",
+      "event": "tweet_scheduled",
+      "content_preview": "Big announcement coming\\!",
+      "result": {
+        "draft_file": "DRAFT_TWITTER_20260306_095456.md",
+        "approval_file": "TWITTER_20260306_095456.md",
+        "scheduled_time": "2026-03-12T15:00:00Z"
+      }
+    },
+    {
+      "timestamp": "2026-03-06T15:19:10Z",
+      "platform": "facebook",
+      "event": "dry_run_post",
+      "content_preview": "Gold tier test post",
+      "result": {
+        "success": true,
+        "platform": "facebook",
+        "dry_run": true,
+        "would_post": "Gold tier test post",
+        "image": null
+      }
+    },
+    {
+      "timestamp": "2026-03-06T15:19:10Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+        "original_length": 300,
+        "truncated": true
+      }
+    },
+    {
+      "timestamp": "2026-03-06T15:21:48Z",
+      "platform": "facebook",
+      "event": "dry_run_post",
+      "content_preview": "Gold tier test post",
+      "result": {
+        "success": true,
+        "platform": "facebook",
+        "dry_run": true,
+        "would_post": "Gold tier test post",
+        "image": null
+      }
+    },
+    {
+      "timestamp": "2026-03-06T15:21:48Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+        "original_length": 300,
+        "truncated": true
+      }
+    },
+    {
+      "timestamp": "2026-03-06T15:24:47Z",
+      "platform": "facebook",
+      "event": "dry_run_post",
+      "content_preview": "Gold tier test post",
+      "result": {
+        "success": true,
+        "platform": "facebook",
+        "dry_run": true,
+        "would_post": "Gold tier test post",
+        "image": null
+      }
+    },
+    {
+      "timestamp": "2026-03-06T15:24:47Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+        "original_length": 300,
+        "truncated": true
+      }
+    },
+    {
+      "timestamp": "2026-03-06T15:25:22Z",
+      "platform": "facebook",
+      "event": "dry_run_post",
+      "content_preview": "Gold tier test post",
+      "result": {
+        "success": true,
+        "platform": "facebook",
+        "dry_run": true,
+        "would_post": "Gold tier test post",
+        "image": null
+      }
+    },
+    {
+      "timestamp": "2026-03-06T15:25:22Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+        "original_length": 300,
+        "truncated": true
+      }
+    },
+    {
+      "timestamp": "2026-03-07T21:19:15Z",
+      "platform": "facebook",
+      "event": "dry_run_post",
+      "content_preview": "This is a test post for Gold Tier validation",
+      "result": {
+        "success": true,
+        "platform": "facebook",
+        "dry_run": true,
+        "would_post": "This is a test post for Gold Tier validation",
+        "image": null
+      }
+    },
+    {
+      "timestamp": "2026-03-07T21:19:15Z",
+      "platform": "instagram",
+      "event": "dry_run_post",
+      "content_preview": "Test Instagram post",
+      "result": {
+        "success": true,
+        "platform": "instagram",
+        "dry_run": true,
+        "would_post": "Test Instagram post",
+        "image": "test.jpg"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T21:19:15Z",
+      "platform": "facebook",
+      "event": "post_scheduled",
+      "content_preview": "Gold Tier launch announcement\\!",
+      "result": {
+        "draft_file": "DRAFT_facebook_20260307_211915.md",
+        "approval_file": "SOCIAL_facebook_20260307_211915.md",
+        "scheduled_time": "2026-03-10T09:00:00"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T21:19:15Z",
+      "platform": "both",
+      "event": "post_scheduled",
+      "content_preview": "Test both platforms",
+      "result": {
+        "draft_file": "DRAFT_both_20260307_211915.md",
+        "approval_file": "SOCIAL_both_20260307_211915.md",
+        "scheduled_time": "2026-03-10T10:00:00"
+      }
+    },
+    {
+      "timestamp": "2026-03-07T21:24:59Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+        "original_length": 300,
+        "truncated": true
+      }
+    },
+    {
+      "timestamp": "2026-03-07T21:24:59Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "Gold Tier testing complete\\! #AI #Automation",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "Gold Tier testing complete\\! #AI #Automation",
+        "original_length": 44,
+        "truncated": false
+      }
+    },
+    {
+      "timestamp": "2026-03-07T21:25:00Z",
+      "platform": "twitter",
+      "event": "dry_run_thread",
+      "content_preview": "Thread of 3 tweets",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "count": 3,
+        "tweets": [
+          "Tweet 1: Gold Tier is complete",
+          "Tweet 2: 107/107 tests passing",
+          "Tweet 3: Moving to Platinum now"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-07T21:25:00Z",
+      "platform": "twitter",
+      "event": "tweet_scheduled",
+      "content_preview": "Scheduled tweet test for Gold Tier",
+      "result": {
+        "draft_file": "DRAFT_TWITTER_20260307_212500.md",
+        "approval_file": "TWITTER_20260307_212500.md",
+        "scheduled_time": "2026-03-10T08:00:00"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T21:47:14Z",
+      "platform": "facebook",
+      "event": "dry_run_post",
+      "content_preview": "Test post for Gold deep test",
+      "result": {
+        "success": true,
+        "platform": "facebook",
+        "dry_run": true,
+        "would_post": "Test post for Gold deep test",
+        "image": null
+      }
+    },
+    {
+      "timestamp": "2026-03-08T21:47:14Z",
+      "platform": "instagram",
+      "event": "dry_run_post",
+      "content_preview": "Test caption",
+      "result": {
+        "success": true,
+        "platform": "instagram",
+        "dry_run": true,
+        "would_post": "Test caption",
+        "image": "test.jpg"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T21:47:14Z",
+      "platform": "facebook",
+      "event": "post_scheduled",
+      "content_preview": "Gold Tier launch announcement\\!",
+      "result": {
+        "draft_file": "DRAFT_facebook_20260308_214714.md",
+        "approval_file": "SOCIAL_facebook_20260308_214714.md",
+        "scheduled_time": "2026-03-10T09:00:00"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T21:47:15Z",
+      "platform": "both",
+      "event": "post_scheduled",
+      "content_preview": "Both platforms test",
+      "result": {
+        "draft_file": "DRAFT_both_20260308_214715.md",
+        "approval_file": "SOCIAL_both_20260308_214715.md",
+        "scheduled_time": "2026-03-10T10:00:00"
+      }
+    },
+    {
+      "timestamp": "2026-03-08T21:50:51Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+        "original_length": 300,
+        "truncated": true
+      }
+    },
+    {
+      "timestamp": "2026-03-08T21:50:51Z",
+      "platform": "twitter",
+      "event": "dry_run_tweet",
+      "content_preview": "Hello from Gold deep test\\!",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "content": "Hello from Gold deep test\\!",
+        "original_length": 27,
+        "truncated": false
+      }
+    },
+    {
+      "timestamp": "2026-03-08T21:50:51Z",
+      "platform": "twitter",
+      "event": "dry_run_thread",
+      "content_preview": "Thread of 3 tweets",
+      "result": {
+        "success": true,
+        "platform": "twitter",
+        "dry_run": true,
+        "count": 3,
+        "tweets": [
+          "Tweet 1 of 3",
+          "Tweet 2 of 3",
+          "Tweet 3 of 3"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-08T21:50:51Z",
+      "platform": "twitter",
+      "event": "tweet_scheduled",
+      "content_preview": "Scheduled tweet test",
+      "result": {
+        "draft_file": "DRAFT_TWITTER_20260308_215051.md",
+        "approval_file": "TWITTER_20260308_215051.md",
+        "scheduled_time": "2026-03-10T09:00:00Z"
+      }
+    }
+  ]
+}

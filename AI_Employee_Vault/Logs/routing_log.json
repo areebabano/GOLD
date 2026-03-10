@@ -1,0 +1,247 @@
+[
+  {
+    "timestamp": "2026-03-06T02:22:23Z",
+    "filename": "EMAIL_20260225_110000_Test.md",
+    "domain": "business",
+    "keywords_matched": [
+      "payment",
+      "client",
+      "deadline"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T02:22:23Z",
+    "filename": "EMAIL_BATCH_A.md",
+    "domain": "business",
+    "keywords_matched": [
+      "project",
+      "proposal"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T02:22:23Z",
+    "filename": "EMAIL_BATCH_B.md",
+    "domain": "business",
+    "keywords_matched": [
+      "meeting"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T02:22:23Z",
+    "filename": "EMAIL_BATCH_C.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T02:22:23Z",
+    "filename": "EMAIL_TEST_SILVER.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "client"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T14:22:24Z",
+    "filename": "EMAIL_goldtest_exec_src.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "vendor"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T14:22:24Z",
+    "filename": "EMAIL_goldtest_src.md",
+    "domain": "business",
+    "keywords_matched": [
+      "client",
+      "project"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T14:22:24Z",
+    "filename": "LINKEDIN_LI_Tester_20260306.md",
+    "domain": "unclassified",
+    "keywords_matched": []
+  },
+  {
+    "timestamp": "2026-03-06T14:22:24Z",
+    "filename": "LINKEDIN_LI_Tester_CMT_20260306.md",
+    "domain": "unclassified",
+    "keywords_matched": []
+  },
+  {
+    "timestamp": "2026-03-06T14:22:24Z",
+    "filename": "WHATSAPP_TestSender_20260306.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T15:19:04Z",
+    "filename": "TEST_ROUTE.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T15:19:17Z",
+    "filename": "TEST_INVOICE_E2E.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment",
+      "client",
+      "project"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T15:21:43Z",
+    "filename": "TEST_ROUTE.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T15:24:41Z",
+    "filename": "TEST_ROUTE.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment"
+    ]
+  },
+  {
+    "timestamp": "2026-03-06T15:25:17Z",
+    "filename": "TEST_ROUTE.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment"
+    ]
+  },
+  {
+    "timestamp": "2026-03-07T21:10:38Z",
+    "filename": "TEST_ROUTER_A.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment",
+      "client"
+    ]
+  },
+  {
+    "timestamp": "2026-03-07T21:10:38Z",
+    "filename": "TEST_ROUTER_B.md",
+    "domain": "personal",
+    "keywords_matched": [
+      "family",
+      "home"
+    ]
+  },
+  {
+    "timestamp": "2026-03-07T21:10:38Z",
+    "filename": "TEST_ROUTER_C.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment",
+      "client",
+      "home"
+    ]
+  },
+  {
+    "timestamp": "2026-03-07T21:10:38Z",
+    "filename": "TEST_ROUTER_D.md",
+    "domain": "unclassified",
+    "keywords_matched": []
+  },
+  {
+    "timestamp": "2026-03-07T21:10:38Z",
+    "filename": "TEST_ROUTER_E.md",
+    "domain": "unclassified",
+    "keywords_matched": []
+  },
+  {
+    "timestamp": "2026-03-07T21:10:42Z",
+    "filename": "TEST_ROUTER_D.md",
+    "domain": "unclassified",
+    "keywords_matched": []
+  },
+  {
+    "timestamp": "2026-03-07T21:10:42Z",
+    "filename": "TEST_ROUTER_E.md",
+    "domain": "unclassified",
+    "keywords_matched": []
+  },
+  {
+    "timestamp": "2026-03-08T21:44:57Z",
+    "filename": "TEST_ROUTER_A.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment",
+      "client"
+    ]
+  },
+  {
+    "timestamp": "2026-03-08T21:44:57Z",
+    "filename": "TEST_ROUTER_B.md",
+    "domain": "personal",
+    "keywords_matched": [
+      "family",
+      "home"
+    ]
+  },
+  {
+    "timestamp": "2026-03-08T21:44:57Z",
+    "filename": "TEST_ROUTER_C.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "payment",
+      "client",
+      "home"
+    ]
+  },
+  {
+    "timestamp": "2026-03-08T21:44:57Z",
+    "filename": "TEST_ROUTER_D.md",
+    "domain": "unclassified",
+    "keywords_matched": []
+  },
+  {
+    "timestamp": "2026-03-08T21:44:57Z",
+    "filename": "TEST_ROUTER_E.md",
+    "domain": "unclassified",
+    "keywords_matched": []
+  },
+  {
+    "timestamp": "2026-03-08T22:10:19Z",
+    "filename": "E2E_TEST_GOLD.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "client",
+      "project",
+      "billing"
+    ]
+  },
+  {
+    "timestamp": "2026-03-08T22:43:50Z",
+    "filename": "E2E_FINAL.md",
+    "domain": "business",
+    "keywords_matched": [
+      "invoice",
+      "client"
+    ]
+  }
+]

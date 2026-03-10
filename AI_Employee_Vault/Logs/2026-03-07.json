@@ -1,0 +1,277 @@
+{
+  "log_date": "2026-03-07",
+  "tier": "Gold",
+  "entries": [
+    {
+      "timestamp": "2026-03-07T17:55:41Z",
+      "level": "INFO",
+      "component": "TwitterWatcher",
+      "event": "twitter_summary_generated",
+      "status": "success",
+      "actor": "Twitter Watcher (Gold Tier)",
+      "details": "Twitter_Summary_2026-03-07.md"
+    },
+    {
+      "timestamp": "2026-03-07T17:55:41Z",
+      "action_type": "twitter_watch_cycle",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "Twitter_Summary_2026-03-07.md",
+      "parameters": {
+        "mentions": 3,
+        "dms": 1,
+        "urgent": 0,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T17:55:42Z",
+      "level": "INFO",
+      "component": "SocialMonitor",
+      "event": "social_summary_generated",
+      "status": "success",
+      "actor": "Social Monitor (Gold Tier)",
+      "details": "Social_Summary_2026-03-07.md"
+    },
+    {
+      "timestamp": "2026-03-07T20:31:49Z",
+      "level": "INFO",
+      "component": "TwitterWatcher",
+      "event": "twitter_summary_generated",
+      "status": "success",
+      "actor": "Twitter Watcher (Gold Tier)",
+      "details": "Twitter_Summary_2026-03-07.md"
+    },
+    {
+      "timestamp": "2026-03-07T20:31:49Z",
+      "action_type": "twitter_watch_cycle",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "Twitter_Summary_2026-03-07.md",
+      "parameters": {
+        "mentions": 3,
+        "dms": 1,
+        "urgent": 0,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T20:31:49Z",
+      "level": "INFO",
+      "component": "SocialMonitor",
+      "event": "social_summary_generated",
+      "status": "success",
+      "actor": "Social Monitor (Gold Tier)",
+      "details": "Social_Summary_2026-03-07.md"
+    },
+    {
+      "timestamp": "2026-03-07T20:32:01Z",
+      "level": "INFO",
+      "component": "AccountingWatcher",
+      "event": "accounting_nightly_run",
+      "status": "success",
+      "actor": "Accounting Watcher (Gold Tier)",
+      "details": "income=$8450.0, overdue=2"
+    },
+    {
+      "timestamp": "2026-03-07T20:32:01Z",
+      "action_type": "accounting_check",
+      "actor": "accounting_watcher",
+      "domain": "business",
+      "target": "Current_Month.md",
+      "parameters": {
+        "income": 8450.0,
+        "expenses": 3200.0,
+        "net": 5250.0,
+        "overdue": 2,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T21:00:05Z",
+      "level": "INFO",
+      "component": "TwitterWatcher",
+      "event": "twitter_summary_generated",
+      "status": "success",
+      "actor": "Twitter Watcher (Gold Tier)",
+      "details": "Twitter_Summary_2026-03-07.md"
+    },
+    {
+      "timestamp": "2026-03-07T21:00:05Z",
+      "action_type": "twitter_watch_cycle",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "Twitter_Summary_2026-03-07.md",
+      "parameters": {
+        "mentions": 3,
+        "dms": 1,
+        "urgent": 0,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T21:14:09Z",
+      "action_type": "test_action",
+      "actor": "test_suite",
+      "domain": "business",
+      "target": "test_target",
+      "parameters": {
+        "test": "value"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T21:14:09Z",
+      "action_type": "email_send",
+      "actor": "action_executor",
+      "domain": "business",
+      "target": "client@test.com",
+      "parameters": {
+        "subject": "Test"
+      },
+      "approval_status": "human_approved",
+      "result": "failed",
+      "error": "SMTP connection refused"
+    },
+    {
+      "timestamp": "2026-03-07T21:14:22Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_quarantine",
+      "error_type": "DATA_ERROR",
+      "file": "TEST_BAD_FILE.md",
+      "context": "test quarantine",
+      "action_taken": "quarantined",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-07T21:14:22Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "TEST_BAD_FILE.md",
+      "parameters": {
+        "error_type": "DATA_ERROR",
+        "strategy": "quarantine",
+        "context": "test quarantine"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T21:14:22Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_review",
+      "error_type": "LOGIC_ERROR",
+      "file": "TEST_LOGIC_ERROR.md",
+      "context": "test logic error",
+      "action_taken": "moved_to_review",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-07T21:14:22Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "TEST_LOGIC_ERROR.md",
+      "parameters": {
+        "error_type": "LOGIC_ERROR",
+        "strategy": "review",
+        "context": "test logic error"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T21:14:22Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_pause",
+      "error_type": "AUTH_ERROR",
+      "file": "—",
+      "context": "Gmail token expired",
+      "action_taken": "pause",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-07T21:14:22Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "unknown",
+      "parameters": {
+        "error_type": "AUTH_ERROR",
+        "strategy": "pause",
+        "context": "Gmail token expired"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T21:19:15Z",
+      "action_type": "social_schedule",
+      "actor": "social_media_agent",
+      "domain": "business",
+      "target": "DRAFT_facebook_20260307_211915.md",
+      "parameters": {
+        "platform": "facebook",
+        "scheduled_time": "2026-03-10T09:00:00",
+        "content_preview": "Gold Tier launch announcement\\!"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T21:19:15Z",
+      "action_type": "social_schedule",
+      "actor": "social_media_agent",
+      "domain": "business",
+      "target": "DRAFT_both_20260307_211915.md",
+      "parameters": {
+        "platform": "both",
+        "scheduled_time": "2026-03-10T10:00:00",
+        "content_preview": "Test both platforms"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-07T21:25:00Z",
+      "action_type": "tweet_schedule",
+      "actor": "twitter_agent",
+      "domain": "business",
+      "target": "DRAFT_TWITTER_20260307_212500.md",
+      "parameters": {
+        "scheduled_time": "2026-03-10T08:00:00",
+        "content_preview": "Scheduled tweet test for Gold Tier",
+        "char_count": 34
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    }
+  ]
+}

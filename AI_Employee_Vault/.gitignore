@@ -1,0 +1,52 @@
+# AI Employee Vault — Git Ignore
+
+# Environment files (secrets) — NEVER commit these
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+
+# Explicit skill .env paths (extra safety)
+Skills/Approval_Gate/.env
+Skills/Approval_Generator/.env
+Skills/Approval_Watcher/.env
+Skills/Audit_Logger/.env
+Skills/Cross_Domain_Router/.env
+Skills/Daily_Briefing/.env
+Skills/Error_Recovery/.env
+Skills/File_System_Watcher/.env
+Skills/Gmail_Watcher/.env
+Skills/LinkedIn_Watcher/.env
+Skills/MCP_Action_Executor/.env
+Skills/Odoo_Accounting/.env
+Skills/Plan_Generator/.env
+Skills/Social_Media_Agent/.env
+Skills/Twitter_Agent/.env
+Skills/WhatsApp_Watcher/.env
+MCP_Servers/odoo_mcp/.env
+
+# Keep example templates (no real secrets)
+!.env.example
+!**/.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Watcher state files (runtime)
+.watcher_seen.json
+.gmail_seen.json
+.router_seen.json
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PM2 logs
+*.pm2

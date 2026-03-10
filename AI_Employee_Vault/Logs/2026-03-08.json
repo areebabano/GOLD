@@ -1,0 +1,497 @@
+{
+  "entries": [
+    {
+      "timestamp": "2026-03-08T21:45:23Z",
+      "action_type": "file_detect",
+      "actor": "watcher",
+      "domain": "business",
+      "target": "test_target",
+      "parameters": {
+        "test": "value"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T21:45:23Z",
+      "action_type": "email_send",
+      "actor": "action_executor",
+      "domain": "business",
+      "target": "client@test.com",
+      "parameters": {
+        "subject": "Test"
+      },
+      "approval_status": "human_approved",
+      "result": "failed",
+      "error": "SMTP connection refused"
+    },
+    {
+      "timestamp": "2026-03-08T21:46:30Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_retry",
+      "error_type": "TRANSIENT",
+      "file": "—",
+      "context": "All 3 retries exhausted: network error",
+      "action_taken": "retry_logged",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T21:46:30Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "unknown",
+      "parameters": {
+        "error_type": "TRANSIENT",
+        "strategy": "retry",
+        "context": "All 3 retries exhausted: network error"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T21:46:30Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_quarantine",
+      "error_type": "DATA_ERROR",
+      "file": "TEST_QUARANTINE_FILE.md",
+      "context": "malformed data",
+      "action_taken": "quarantined",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T21:46:30Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "TEST_QUARANTINE_FILE.md",
+      "parameters": {
+        "error_type": "DATA_ERROR",
+        "strategy": "quarantine",
+        "context": "malformed data"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T21:46:30Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_review",
+      "error_type": "LOGIC_ERROR",
+      "file": "TEST_REVIEW_FILE.md",
+      "context": "logic error test",
+      "action_taken": "moved_to_review",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T21:46:30Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "TEST_REVIEW_FILE.md",
+      "parameters": {
+        "error_type": "LOGIC_ERROR",
+        "strategy": "review",
+        "context": "logic error test"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T21:46:30Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_pause",
+      "error_type": "AUTH_ERROR",
+      "file": "—",
+      "context": "credentials expired",
+      "action_taken": "pause",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T21:46:30Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "unknown",
+      "parameters": {
+        "error_type": "AUTH_ERROR",
+        "strategy": "pause",
+        "context": "credentials expired"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T21:47:14Z",
+      "action_type": "social_schedule",
+      "actor": "social_media_agent",
+      "domain": "business",
+      "target": "DRAFT_facebook_20260308_214714.md",
+      "parameters": {
+        "platform": "facebook",
+        "scheduled_time": "2026-03-10T09:00:00",
+        "content_preview": "Gold Tier launch announcement\\!"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T21:47:15Z",
+      "action_type": "social_schedule",
+      "actor": "social_media_agent",
+      "domain": "business",
+      "target": "DRAFT_both_20260308_214715.md",
+      "parameters": {
+        "platform": "both",
+        "scheduled_time": "2026-03-10T10:00:00",
+        "content_preview": "Both platforms test"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T21:50:51Z",
+      "action_type": "tweet_schedule",
+      "actor": "twitter_agent",
+      "domain": "business",
+      "target": "DRAFT_TWITTER_20260308_215051.md",
+      "parameters": {
+        "scheduled_time": "2026-03-10T09:00:00Z",
+        "content_preview": "Scheduled tweet test",
+        "char_count": 20
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:06:50Z",
+      "level": "INFO",
+      "component": "SocialMonitor",
+      "event": "social_summary_generated",
+      "status": "success",
+      "actor": "Social Monitor (Gold Tier)",
+      "details": "Social_Summary_2026-03-08.md"
+    },
+    {
+      "timestamp": "2026-03-08T22:06:50Z",
+      "action_type": "twitter_urgent_flag",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "TWITTER_MENTION_sample_002.md",
+      "parameters": {
+        "mention_id": "sample_002",
+        "keywords": [
+          "asap",
+          "urgent"
+        ]
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:06:51Z",
+      "level": "INFO",
+      "component": "TwitterWatcher",
+      "event": "twitter_summary_generated",
+      "status": "success",
+      "actor": "Twitter Watcher (Gold Tier)",
+      "details": "Twitter_Summary_2026-03-08.md"
+    },
+    {
+      "timestamp": "2026-03-08T22:06:51Z",
+      "action_type": "twitter_watch_cycle",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "Twitter_Summary_2026-03-08.md",
+      "parameters": {
+        "mentions": 3,
+        "dms": 1,
+        "urgent": 1,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:16:03Z",
+      "level": "AUDIT",
+      "component": "ApprovalGate",
+      "event": "approval_request_created",
+      "file": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "source_plan": "PLAN_E2E_TEST_GOLD.md",
+      "recipient": "client.test@example.com",
+      "status": "success",
+      "actor": "Approval Gate (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:16:03Z",
+      "action_type": "approval_create",
+      "actor": "approval_gate",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "parameters": {
+        "source_plan": "PLAN_E2E_TEST_GOLD.md",
+        "recipient": "client.test@example.com",
+        "priority": "HIGH"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:16:20Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:16:20Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:18:35Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:18:35Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:19:45Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:19:45Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:25:50Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:25:50Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:27:26Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "TEST_WRITE.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:27:26Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "TEST_WRITE.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:28:06Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "TEST_PERSISTENT.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:28:07Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "TEST_PERSISTENT.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:28:37Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:28:37Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_TEST_GOLD_20260308_221603.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:45:19Z",
+      "level": "AUDIT",
+      "component": "ApprovalGate",
+      "event": "approval_request_created",
+      "file": "APPROVAL_PLAN_E2E_FINAL_20260308_224519.md",
+      "source_plan": "PLAN_E2E_FINAL.md",
+      "recipient": "client@test.com",
+      "status": "success",
+      "actor": "Approval Gate (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:45:19Z",
+      "action_type": "approval_create",
+      "actor": "approval_gate",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_FINAL_20260308_224519.md",
+      "parameters": {
+        "source_plan": "PLAN_E2E_FINAL.md",
+        "recipient": "client@test.com",
+        "priority": "HIGH"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:45:38Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "APPROVAL_PLAN_E2E_FINAL_20260308_224519.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:45:38Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_FINAL_20260308_224519.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T22:45:51Z",
+      "level": "AUDIT",
+      "component": "ApprovalGate",
+      "event": "approval_request_created",
+      "file": "APPROVAL_PLAN_E2E_FINAL_20260308_224551.md",
+      "source_plan": "PLAN_E2E_FINAL.md",
+      "recipient": "client@test.com",
+      "status": "success",
+      "actor": "Approval Gate (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-08T22:45:51Z",
+      "action_type": "approval_create",
+      "actor": "approval_gate",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_E2E_FINAL_20260308_224551.md",
+      "parameters": {
+        "source_plan": "PLAN_E2E_FINAL.md",
+        "recipient": "client@test.com",
+        "priority": "HIGH"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-08T23:00:00Z",
+      "level": "INFO",
+      "component": "TwitterWatcher",
+      "event": "twitter_summary_generated",
+      "status": "success",
+      "actor": "Twitter Watcher (Gold Tier)",
+      "details": "Twitter_Summary_2026-03-08.md"
+    },
+    {
+      "timestamp": "2026-03-08T23:00:00Z",
+      "action_type": "twitter_watch_cycle",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "Twitter_Summary_2026-03-08.md",
+      "parameters": {
+        "mentions": 3,
+        "dms": 1,
+        "urgent": 0,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    }
+  ]
+}

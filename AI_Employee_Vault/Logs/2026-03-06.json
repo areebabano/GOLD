@@ -1,0 +1,479 @@
+{
+  "entries": [
+    {
+      "timestamp": "2026-03-06T02:27:18Z",
+      "action_type": "file_detect",
+      "actor": "audit_logger",
+      "domain": "system",
+      "target": "test_entry",
+      "parameters": {
+        "test": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T02:32:19Z",
+      "action_type": "email_detect",
+      "actor": "test_validation",
+      "domain": "system",
+      "target": "test_file.md",
+      "parameters": {
+        "test": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T08:37:06Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_quarantine",
+      "error_type": "DATA_ERROR",
+      "file": "—",
+      "context": "test malformed data",
+      "action_taken": "logged_only",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-06T08:37:06Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "unknown",
+      "parameters": {
+        "error_type": "DATA_ERROR",
+        "strategy": "quarantine",
+        "context": "test malformed data"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T08:37:06Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_review",
+      "error_type": "LOGIC_ERROR",
+      "file": "—",
+      "context": "test logic error",
+      "action_taken": "logged_only",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-06T08:37:06Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "unknown",
+      "parameters": {
+        "error_type": "LOGIC_ERROR",
+        "strategy": "review",
+        "context": "test logic error"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T08:37:06Z",
+      "level": "ERROR",
+      "component": "ErrorHandler",
+      "event": "error_retry",
+      "error_type": "TRANSIENT",
+      "file": "—",
+      "context": "test network timeout",
+      "action_taken": "retry_logged",
+      "status": "success",
+      "actor": "Error Handler (Gold Tier)"
+    },
+    {
+      "timestamp": "2026-03-06T08:37:06Z",
+      "action_type": "error_recovery",
+      "actor": "error_handler",
+      "domain": "system",
+      "target": "unknown",
+      "parameters": {
+        "error_type": "TRANSIENT",
+        "strategy": "retry",
+        "context": "test network timeout"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T09:01:25Z",
+      "level": "INFO",
+      "component": "SocialMonitor",
+      "event": "social_summary_generated",
+      "status": "success",
+      "actor": "Social Monitor (Gold Tier)",
+      "details": "Social_Summary_2026-03-06.md"
+    },
+    {
+      "timestamp": "2026-03-06T09:01:53Z",
+      "action_type": "social_schedule",
+      "actor": "social_media_agent",
+      "domain": "business",
+      "target": "DRAFT_both_20260306_090153.md",
+      "parameters": {
+        "platform": "both",
+        "scheduled_time": "2026-03-10T09:00:00Z",
+        "content_preview": "Launch day announcement\\!"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T09:54:08Z",
+      "action_type": "twitter_urgent_flag",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "TWITTER_MENTION_sample_002.md",
+      "parameters": {
+        "mention_id": "sample_002",
+        "keywords": [
+          "urgent",
+          "asap"
+        ]
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T09:54:08Z",
+      "level": "INFO",
+      "component": "TwitterWatcher",
+      "event": "twitter_summary_generated",
+      "status": "success",
+      "actor": "Twitter Watcher (Gold Tier)",
+      "details": "Twitter_Summary_2026-03-06.md"
+    },
+    {
+      "timestamp": "2026-03-06T09:54:08Z",
+      "action_type": "twitter_watch_cycle",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "Twitter_Summary_2026-03-06.md",
+      "parameters": {
+        "mentions": 3,
+        "dms": 1,
+        "urgent": 1,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T09:54:56Z",
+      "action_type": "tweet_schedule",
+      "actor": "twitter_agent",
+      "domain": "business",
+      "target": "DRAFT_TWITTER_20260306_095456.md",
+      "parameters": {
+        "scheduled_time": "2026-03-12T15:00:00Z",
+        "content_preview": "Big announcement coming\\!",
+        "char_count": 25
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T10:11:48Z",
+      "action_type": "overdue_flag",
+      "actor": "accounting_watcher",
+      "domain": "business",
+      "target": "OVERDUE_Acme_Corp.md",
+      "parameters": {
+        "invoice": "INV/2026/0042",
+        "partner": "Acme Corp",
+        "amount": 2500.0,
+        "days_overdue": 20
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T10:11:48Z",
+      "action_type": "overdue_flag",
+      "actor": "accounting_watcher",
+      "domain": "business",
+      "target": "OVERDUE_GlobalTech_Ltd.md",
+      "parameters": {
+        "invoice": "INV/2026/0038",
+        "partner": "GlobalTech Ltd",
+        "amount": 4800.0,
+        "days_overdue": 30
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T10:11:48Z",
+      "level": "INFO",
+      "component": "AccountingWatcher",
+      "event": "accounting_nightly_run",
+      "status": "success",
+      "actor": "Accounting Watcher (Gold Tier)",
+      "details": "income=$8450.0, overdue=2"
+    },
+    {
+      "timestamp": "2026-03-06T10:11:48Z",
+      "action_type": "accounting_check",
+      "actor": "accounting_watcher",
+      "domain": "business",
+      "target": "Current_Month.md",
+      "parameters": {
+        "income": 8450.0,
+        "expenses": 3200.0,
+        "net": 5250.0,
+        "overdue": 2,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T13:32:45Z",
+      "level": "INFO",
+      "component": "SocialMonitor",
+      "event": "social_summary_generated",
+      "status": "success",
+      "actor": "Social Monitor (Gold Tier)",
+      "details": "Social_Summary_2026-03-06.md"
+    },
+    {
+      "timestamp": "2026-03-06T13:32:46Z",
+      "level": "INFO",
+      "component": "TwitterWatcher",
+      "event": "twitter_summary_generated",
+      "status": "success",
+      "actor": "Twitter Watcher (Gold Tier)",
+      "details": "Twitter_Summary_2026-03-06.md"
+    },
+    {
+      "timestamp": "2026-03-06T13:32:46Z",
+      "action_type": "twitter_watch_cycle",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "Twitter_Summary_2026-03-06.md",
+      "parameters": {
+        "mentions": 3,
+        "dms": 1,
+        "urgent": 0,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T14:22:22Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "PLAN_GOLDTEST_EXEC.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-06T14:22:22Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "PLAN_GOLDTEST_EXEC.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T14:22:24Z",
+      "action_type": "gold_test",
+      "actor": "test_gold_tier_final",
+      "domain": "test",
+      "target": "test_file.md",
+      "parameters": {
+        "phase": "validation"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T14:23:13Z",
+      "level": "AUDIT",
+      "component": "ApprovalGate",
+      "event": "approval_request_created",
+      "file": "APPROVAL_PLAN_GOLDTEST_EMAIL_20260306_142313.md",
+      "source_plan": "PLAN_GOLDTEST_EMAIL.md",
+      "recipient": "unknown",
+      "status": "success",
+      "actor": "Approval Gate (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-06T14:23:13Z",
+      "action_type": "approval_create",
+      "actor": "approval_gate",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_GOLDTEST_EMAIL_20260306_142313.md",
+      "parameters": {
+        "source_plan": "PLAN_GOLDTEST_EMAIL.md",
+        "recipient": "unknown",
+        "priority": "HIGH"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T14:25:13Z",
+      "level": "AUDIT",
+      "component": "ApprovalWatcher",
+      "event": "APPROVED_AND_EXECUTED",
+      "file": "PLAN_GOLDTEST_EXEC.md",
+      "status": "success",
+      "actor": "Approval Watcher (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-06T14:25:13Z",
+      "action_type": "approval_approve",
+      "actor": "approval_watcher",
+      "domain": "business",
+      "target": "PLAN_GOLDTEST_EXEC.md",
+      "parameters": {},
+      "approval_status": "human_approved",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T14:25:13Z",
+      "level": "AUDIT",
+      "component": "ApprovalGate",
+      "event": "approval_request_created",
+      "file": "APPROVAL_PLAN_GOLDTEST_EMAIL_20260306_142513.md",
+      "source_plan": "PLAN_GOLDTEST_EMAIL.md",
+      "recipient": "newclient@external.com",
+      "status": "success",
+      "actor": "Approval Gate (Silver Tier)"
+    },
+    {
+      "timestamp": "2026-03-06T14:25:13Z",
+      "action_type": "approval_create",
+      "actor": "approval_gate",
+      "domain": "business",
+      "target": "APPROVAL_PLAN_GOLDTEST_EMAIL_20260306_142513.md",
+      "parameters": {
+        "source_plan": "PLAN_GOLDTEST_EMAIL.md",
+        "recipient": "newclient@external.com",
+        "priority": "HIGH"
+      },
+      "approval_status": "pending",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T14:25:15Z",
+      "action_type": "gold_test",
+      "actor": "test_gold_tier_final",
+      "domain": "test",
+      "target": "test_file.md",
+      "parameters": {
+        "phase": "validation"
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T15:00:01Z",
+      "level": "INFO",
+      "component": "TwitterWatcher",
+      "event": "twitter_summary_generated",
+      "status": "success",
+      "actor": "Twitter Watcher (Gold Tier)",
+      "details": "Twitter_Summary_2026-03-06.md"
+    },
+    {
+      "timestamp": "2026-03-06T15:00:01Z",
+      "action_type": "twitter_watch_cycle",
+      "actor": "twitter_watcher",
+      "domain": "business",
+      "target": "Twitter_Summary_2026-03-06.md",
+      "parameters": {
+        "mentions": 3,
+        "dms": 1,
+        "urgent": 0,
+        "dry_run": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T15:19:04Z",
+      "action_type": "gold_test_phase3",
+      "actor": "gold_tier_full_test",
+      "domain": "test",
+      "target": "test_audit_entry.md",
+      "parameters": {
+        "test": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T15:21:43Z",
+      "action_type": "gold_test_phase3",
+      "actor": "gold_tier_full_test",
+      "domain": "test",
+      "target": "test_audit_entry.md",
+      "parameters": {
+        "test": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T15:24:41Z",
+      "action_type": "gold_test_phase3",
+      "actor": "gold_tier_full_test",
+      "domain": "test",
+      "target": "test_audit_entry.md",
+      "parameters": {
+        "test": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    },
+    {
+      "timestamp": "2026-03-06T15:25:17Z",
+      "action_type": "gold_test_phase3",
+      "actor": "gold_tier_full_test",
+      "domain": "test",
+      "target": "test_audit_entry.md",
+      "parameters": {
+        "test": true
+      },
+      "approval_status": "auto",
+      "result": "success",
+      "error": null
+    }
+  ]
+}

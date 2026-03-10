@@ -1,0 +1,60 @@
+{
+  "date": "2026-03-06T14:25:23.117194+00:00",
+  "tier": "Gold",
+  "total": 224,
+  "passed": 221,
+  "failed": 3,
+  "pct": 98.7,
+  "phases": {
+    "Approval Generator": {
+      "passed": 41,
+      "total": 43
+    },
+    "MCP Action Executor": {
+      "passed": 36,
+      "total": 36
+    },
+    "WhatsApp Watcher": {
+      "passed": 18,
+      "total": 18
+    },
+    "LinkedIn Watcher": {
+      "passed": 23,
+      "total": 23
+    },
+    "CEO Briefing": {
+      "passed": 38,
+      "total": 38
+    },
+    "Watchdog Gold": {
+      "passed": 20,
+      "total": 20
+    },
+    "Audit/Error": {
+      "passed": 8,
+      "total": 8
+    },
+    "E2E Pipeline": {
+      "passed": 10,
+      "total": 10
+    },
+    "Cross-Check": {
+      "passed": 27,
+      "total": 28
+    }
+  },
+  "failures": [
+    {
+      "name": "AG: safe_filename cleans",
+      "detail": ""
+    },
+    {
+      "name": "AG: write_approval_file creates file",
+      "detail": ""
+    },
+    {
+      "name": "XCHECK: Log entry has required fields",
+      "detail": ""
+    }
+  ]
+}

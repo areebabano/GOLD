@@ -1,0 +1,34 @@
+2026-03-06 19:22:18,404  [INFO    ]  Approval request created  [SEND_EMAIL]  →  APPROVAL_send_email_newclient_external.com_20260306_142218.md
+2026-03-06 19:22:21,604  [INFO    ]  [DRY_RUN] Would send EMAIL to 'test@example.com' — preview: This is a test email body.…
+2026-03-06 19:22:21,607  [INFO    ]  [DRY_RUN] Would send WHATSAPP to 'John Doe' — preview: This is a test email body.…
+2026-03-06 19:22:21,609  [INFO    ]  [DRY_RUN] Would send LINKEDIN to 'Jane Smith' — preview: This is a test email body.…
+2026-03-06 19:22:21,672  [INFO    ]  Action file created  →  WHATSAPP_TestSender_20260306.md
+2026-03-06 19:22:21,679  [INFO    ]  Dashboard updated  →  WHATSAPP_TestSender_20260306.md
+2026-03-06 19:22:21,765  [INFO    ]  Already processed (registry)  →  WHATSAPP_TestSender_20260306.md — skipped.
+2026-03-06 19:22:21,792  [INFO    ]  Action file created  →  LINKEDIN_LI_Tester_20260306.md
+2026-03-06 19:22:21,853  [INFO    ]  Dashboard updated  →  LINKEDIN_LI_Tester_20260306.md
+2026-03-06 19:22:21,902  [INFO    ]  Action file created  →  LINKEDIN_LI_Tester_CMT_20260306.md
+2026-03-06 19:22:21,954  [INFO    ]  Dashboard updated  →  LINKEDIN_LI_Tester_CMT_20260306.md
+2026-03-06 19:22:21,957  [INFO    ]  Already processed (registry)  →  LINKEDIN_LI_Tester_20260306.md — skipped.
+2026-03-06 19:22:22,281  [CRITICAL]  CRASH LOOP detected: 'test-proc' restarted 3 times in 600 seconds!
+2026-03-06 19:22:24,791  [INFO    ]  System_Status.md updated
+2026-03-06 19:22:24,826  [WARNING ]  Attempt 1/3 failed (transient error). Retrying in 5s … [gold_test]
+2026-03-06 19:22:29,833  [INFO    ]  Retry succeeded on attempt 2/3: gold_test
+2026-03-06 19:25:11,319  [INFO    ]  Open approval already exists: APPROVAL_send_email_newclient_external.com_20260306_142218.md — skipped.
+2026-03-06 19:25:12,590  [INFO    ]  [DRY_RUN] Would send EMAIL to 'test@example.com' — preview: This is a test email body.…
+2026-03-06 19:25:12,590  [INFO    ]  [DRY_RUN] Would send WHATSAPP to 'John Doe' — preview: This is a test email body.…
+2026-03-06 19:25:12,591  [INFO    ]  [DRY_RUN] Would send LINKEDIN to 'Jane Smith' — preview: This is a test email body.…
+2026-03-06 19:25:12,680  [INFO    ]  Action file created  →  WHATSAPP_TestSender_20260306.md
+2026-03-06 19:25:12,725  [INFO    ]  Dashboard updated  →  WHATSAPP_TestSender_20260306.md
+2026-03-06 19:25:12,744  [INFO    ]  Already processed (registry)  →  WHATSAPP_TestSender_20260306.md — skipped.
+2026-03-06 19:25:12,754  [INFO    ]  Action file created  →  LINKEDIN_LI_Tester_20260306.md
+2026-03-06 19:25:12,781  [INFO    ]  Dashboard updated  →  LINKEDIN_LI_Tester_20260306.md
+2026-03-06 19:25:12,815  [INFO    ]  Action file created  →  LINKEDIN_LI_Tester_CMT_20260306.md
+2026-03-06 19:25:12,863  [INFO    ]  Dashboard updated  →  LINKEDIN_LI_Tester_CMT_20260306.md
+2026-03-06 19:25:12,864  [INFO    ]  Already processed (registry)  →  LINKEDIN_LI_Tester_20260306.md — skipped.
+2026-03-06 19:25:13,108  [CRITICAL]  CRASH LOOP detected: 'test-proc' restarted 3 times in 600 seconds!
+2026-03-06 19:25:15,510  [INFO    ]  System_Status.md updated
+2026-03-06 19:25:15,559  [WARNING ]  Attempt 1/3 failed (transient error). Retrying in 5s … [gold_test]
+2026-03-06 19:25:20,575  [INFO    ]  Retry succeeded on attempt 2/3: gold_test
+2026-03-06 19:25:20,640  [INFO    ]  Approval request created  [SEND_EMAIL]  →  APPROVAL_send_email_e2e_test_newclient.org_20260306_142520.md
+2026-03-06 19:25:20,688  [INFO    ]  [DRY_RUN] Would send EMAIL to 'e2e_test@newclient.org' — preview: Thank you for reaching out. I would be happy to help with your project. Let me review the details and get back to you by end of day.  Best regards…

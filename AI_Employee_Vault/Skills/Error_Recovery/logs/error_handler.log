@@ -1,0 +1,269 @@
+2026-03-06 13:37:06,788  [WARNING ]  Error [DATA_ERROR] strategy=quarantine  context='test malformed data'  file=—
+2026-03-06 13:37:06,789  [WARNING ]  No file to quarantine for DATA_ERROR — logging only
+2026-03-06 13:37:06,843  [WARNING ]  Error [LOGIC_ERROR] strategy=review  context='test logic error'  file=—
+2026-03-06 13:37:06,843  [WARNING ]  No file to move for LOGIC_ERROR — logging only
+2026-03-06 13:37:06,936  [WARNING ]  Error [TRANSIENT] strategy=retry  context='test network timeout'  file=—
+2026-03-06 13:37:06,937  [INFO    ]  RETRY strategy — caller should use with_retry() for backoff
+2026-03-06 14:01:25,731  [INFO    ]  ==============================================================
+2026-03-06 14:01:25,733  [INFO    ]    Social Monitor — Gold Tier
+2026-03-06 14:01:25,734  [INFO    ]    Vault       : D:\AI_Employee_Vault
+2026-03-06 14:01:25,734  [INFO    ]    Social Queue: D:\AI_Employee_Vault\Social_Queue
+2026-03-06 14:01:25,734  [INFO    ]    DRY_RUN     : True
+2026-03-06 14:01:25,735  [INFO    ]    Poll        : every 21600s (6h)
+2026-03-06 14:01:25,735  [INFO    ]  ==============================================================
+2026-03-06 14:01:25,735  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-06 14:01:25,739  [INFO    ]  Executed 0 approved post(s)
+2026-03-06 14:01:25,741  [INFO    ]  Social summary generated: Social_Summary_2026-03-06.md
+2026-03-06 14:01:25,810  [INFO    ]  Next cycle in 21600s ...
+2026-03-06 14:01:53,482  [INFO    ]  [DRY_RUN] Would post to Facebook: "Hello from Gold Tier test\!..."
+2026-03-06 14:01:53,494  [INFO    ]  [DRY_RUN] Would post to Instagram: "Gold Tier IG test..."
+2026-03-06 14:01:53,521  [INFO    ]  Draft created: DRAFT_both_20260306_090153.md
+2026-03-06 14:01:53,523  [INFO    ]  Approval request created: SOCIAL_both_20260306_090153.md
+2026-03-06 14:54:08,361  [INFO    ]  ==============================================================
+2026-03-06 14:54:08,362  [INFO    ]    Twitter Watcher — Gold Tier
+2026-03-06 14:54:08,362  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-06 14:54:08,362  [INFO    ]    DRY_RUN   : True
+2026-03-06 14:54:08,362  [INFO    ]    Poll      : every 7200s (2h)
+2026-03-06 14:54:08,470  [INFO    ]    Keywords  : 20 urgency keywords loaded
+2026-03-06 14:54:08,471  [INFO    ]  ==============================================================
+2026-03-06 14:54:08,471  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-06 14:54:08,475  [INFO    ]  [DRY_RUN] Generating sample mention data for testing
+2026-03-06 14:54:08,475  [INFO    ]  Fetched 3 mentions
+2026-03-06 14:54:08,475  [INFO    ]  [DRY_RUN] Generating sample DM data for testing
+2026-03-06 14:54:08,475  [INFO    ]  Fetched 1 DMs
+2026-03-06 14:54:08,476  [WARNING ]  Urgent mention flagged: TWITTER_MENTION_sample_002.md (keywords: ['urgent', 'asap'])
+2026-03-06 14:54:08,498  [WARNING ]  Flagged 1 urgent mention(s)
+2026-03-06 14:54:08,502  [INFO    ]  Twitter summary generated: Twitter_Summary_2026-03-06.md
+2026-03-06 14:54:08,563  [INFO    ]  Next cycle in 7200s ...
+2026-03-06 14:54:56,347  [INFO    ]  [DRY_RUN] Would tweet: "Gold Tier Twitter test tweet\!"
+2026-03-06 14:54:56,349  [INFO    ]  [DRY_RUN] Would post thread of 3 tweets
+2026-03-06 14:54:56,350  [INFO    ]    [1/3] Tweet 1 of thread
+2026-03-06 14:54:56,350  [INFO    ]    [2/3] Tweet 2 reply
+2026-03-06 14:54:56,350  [INFO    ]    [3/3] Tweet 3 finale
+2026-03-06 14:54:56,380  [INFO    ]  Draft created: DRAFT_TWITTER_20260306_095456.md
+2026-03-06 14:54:56,383  [INFO    ]  Approval request created: TWITTER_20260306_095456.md
+2026-03-06 15:11:48,141  [INFO    ]  ==============================================================
+2026-03-06 15:11:48,142  [INFO    ]    Accounting Watcher — Gold Tier
+2026-03-06 15:11:48,142  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-06 15:11:48,143  [INFO    ]    Odoo URL  : http://localhost:8069
+2026-03-06 15:11:48,143  [INFO    ]    DRY_RUN   : True
+2026-03-06 15:11:48,143  [INFO    ]  ==============================================================
+2026-03-06 15:11:48,144  [INFO    ]  Starting accounting check for 3/2026
+2026-03-06 15:11:48,145  [INFO    ]  Revenue: income=$8450.00, expenses=$3200.00, net=$5250.00
+2026-03-06 15:11:48,145  [INFO    ]  Expenses total: $3200.00
+2026-03-06 15:11:48,146  [INFO    ]  Overdue invoices: 2
+2026-03-06 15:11:48,169  [INFO    ]  Current_Month.md updated
+2026-03-06 15:11:48,170  [WARNING ]  Overdue flagged: OVERDUE_Acme_Corp.md (INV/2026/0042 — $2500.0)
+2026-03-06 15:11:48,250  [WARNING ]  Overdue flagged: OVERDUE_GlobalTech_Ltd.md (INV/2026/0038 — $4800.0)
+2026-03-06 15:11:48,288  [WARNING ]  Flagged 2 new overdue invoice(s)
+2026-03-06 15:11:48,330  [INFO    ]  Dashboard updated with accounting data
+2026-03-06 15:11:48,409  [INFO    ]  Accounting check complete
+2026-03-06 15:11:48,409  [INFO    ]  Single pass complete.
+2026-03-06 18:32:45,676  [INFO    ]  ==============================================================
+2026-03-06 18:32:45,678  [INFO    ]    Social Monitor — Gold Tier
+2026-03-06 18:32:45,678  [INFO    ]    Vault       : D:\AI_Employee_Vault
+2026-03-06 18:32:45,679  [INFO    ]    Social Queue: D:\AI_Employee_Vault\Social_Queue
+2026-03-06 18:32:45,679  [INFO    ]    DRY_RUN     : True
+2026-03-06 18:32:45,680  [INFO    ]    Poll        : every 21600s (6h)
+2026-03-06 18:32:45,680  [INFO    ]  ==============================================================
+2026-03-06 18:32:45,680  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-06 18:32:45,820  [INFO    ]  Executed 0 approved post(s)
+2026-03-06 18:32:45,893  [INFO    ]  Social summary generated: Social_Summary_2026-03-06.md
+2026-03-06 18:32:45,965  [INFO    ]  Next cycle in 21600s ...
+2026-03-06 18:32:45,977  [INFO    ]  ==============================================================
+2026-03-06 18:32:45,979  [INFO    ]    Twitter Watcher — Gold Tier
+2026-03-06 18:32:45,980  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-06 18:32:45,980  [INFO    ]    DRY_RUN   : True
+2026-03-06 18:32:45,981  [INFO    ]    Poll      : every 7200s (2h)
+2026-03-06 18:32:46,070  [INFO    ]    Keywords  : 20 urgency keywords loaded
+2026-03-06 18:32:46,071  [INFO    ]  ==============================================================
+2026-03-06 18:32:46,071  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-06 18:32:46,173  [INFO    ]  [DRY_RUN] Generating sample mention data for testing
+2026-03-06 18:32:46,174  [INFO    ]  Fetched 3 mentions
+2026-03-06 18:32:46,174  [INFO    ]  [DRY_RUN] Generating sample DM data for testing
+2026-03-06 18:32:46,174  [INFO    ]  Fetched 1 DMs
+2026-03-06 18:32:46,369  [INFO    ]  Twitter summary generated: Twitter_Summary_2026-03-06.md
+2026-03-06 18:32:46,987  [INFO    ]  Next cycle in 7200s ...
+2026-03-06 20:00:01,074  [INFO    ]  ==============================================================
+2026-03-06 20:00:01,075  [INFO    ]    Twitter Watcher — Gold Tier
+2026-03-06 20:00:01,076  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-06 20:00:01,077  [INFO    ]    DRY_RUN   : True
+2026-03-06 20:00:01,077  [INFO    ]    Poll      : every 7200s (2h)
+2026-03-06 20:00:01,079  [INFO    ]    Keywords  : 20 urgency keywords loaded
+2026-03-06 20:00:01,080  [INFO    ]  ==============================================================
+2026-03-06 20:00:01,080  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-06 20:00:01,088  [INFO    ]  [DRY_RUN] Generating sample mention data for testing
+2026-03-06 20:00:01,088  [INFO    ]  Fetched 3 mentions
+2026-03-06 20:00:01,089  [INFO    ]  [DRY_RUN] Generating sample DM data for testing
+2026-03-06 20:00:01,089  [INFO    ]  Fetched 1 DMs
+2026-03-06 20:00:01,101  [INFO    ]  Twitter summary generated: Twitter_Summary_2026-03-06.md
+2026-03-06 20:00:01,131  [INFO    ]  Next cycle in 7200s ...
+2026-03-07 22:55:41,131  [INFO    ]  ==============================================================
+2026-03-07 22:55:41,131  [INFO    ]    Twitter Watcher — Gold Tier
+2026-03-07 22:55:41,132  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-07 22:55:41,133  [INFO    ]    DRY_RUN   : True
+2026-03-07 22:55:41,133  [INFO    ]    Poll      : every 7200s (2h)
+2026-03-07 22:55:41,209  [INFO    ]    Keywords  : 20 urgency keywords loaded
+2026-03-07 22:55:41,210  [INFO    ]  ==============================================================
+2026-03-07 22:55:41,211  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-07 22:55:41,417  [INFO    ]  [DRY_RUN] Generating sample mention data for testing
+2026-03-07 22:55:41,417  [INFO    ]  Fetched 3 mentions
+2026-03-07 22:55:41,418  [INFO    ]  [DRY_RUN] Generating sample DM data for testing
+2026-03-07 22:55:41,418  [INFO    ]  Fetched 1 DMs
+2026-03-07 22:55:41,495  [INFO    ]  ==============================================================
+2026-03-07 22:55:41,496  [INFO    ]    Social Monitor — Gold Tier
+2026-03-07 22:55:41,497  [INFO    ]    Vault       : D:\AI_Employee_Vault
+2026-03-07 22:55:41,497  [INFO    ]    Social Queue: D:\AI_Employee_Vault\Social_Queue
+2026-03-07 22:55:41,498  [INFO    ]    DRY_RUN     : True
+2026-03-07 22:55:41,498  [INFO    ]    Poll        : every 21600s (6h)
+2026-03-07 22:55:41,499  [INFO    ]  ==============================================================
+2026-03-07 22:55:41,499  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-07 22:55:41,598  [INFO    ]  Twitter summary generated: Twitter_Summary_2026-03-07.md
+2026-03-07 22:55:41,634  [INFO    ]  Next cycle in 7200s ...
+2026-03-07 22:55:41,656  [INFO    ]  Executed 0 approved post(s)
+2026-03-07 22:55:41,735  [INFO    ]  Social summary generated: Social_Summary_2026-03-07.md
+2026-03-07 22:55:42,099  [INFO    ]  Next cycle in 21600s ...
+2026-03-08 01:31:49,132  [INFO    ]  ==============================================================
+2026-03-08 01:31:49,133  [INFO    ]    Twitter Watcher — Gold Tier
+2026-03-08 01:31:49,133  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-08 01:31:49,134  [INFO    ]    DRY_RUN   : True
+2026-03-08 01:31:49,134  [INFO    ]    Poll      : every 7200s (2h)
+2026-03-08 01:31:49,169  [INFO    ]    Keywords  : 20 urgency keywords loaded
+2026-03-08 01:31:49,169  [INFO    ]  ==============================================================
+2026-03-08 01:31:49,169  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-08 01:31:49,175  [INFO    ]  [DRY_RUN] Generating sample mention data for testing
+2026-03-08 01:31:49,176  [INFO    ]  Fetched 3 mentions
+2026-03-08 01:31:49,176  [INFO    ]  [DRY_RUN] Generating sample DM data for testing
+2026-03-08 01:31:49,176  [INFO    ]  Fetched 1 DMs
+2026-03-08 01:31:49,198  [INFO    ]  Twitter summary generated: Twitter_Summary_2026-03-07.md
+2026-03-08 01:31:49,223  [INFO    ]  Next cycle in 7200s ...
+2026-03-08 01:31:49,669  [INFO    ]  ==============================================================
+2026-03-08 01:31:49,673  [INFO    ]    Social Monitor — Gold Tier
+2026-03-08 01:31:49,675  [INFO    ]    Vault       : D:\AI_Employee_Vault
+2026-03-08 01:31:49,676  [INFO    ]    Social Queue: D:\AI_Employee_Vault\Social_Queue
+2026-03-08 01:31:49,677  [INFO    ]    DRY_RUN     : True
+2026-03-08 01:31:49,678  [INFO    ]    Poll        : every 21600s (6h)
+2026-03-08 01:31:49,678  [INFO    ]  ==============================================================
+2026-03-08 01:31:49,678  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-08 01:31:49,720  [INFO    ]  Executed 0 approved post(s)
+2026-03-08 01:31:49,746  [INFO    ]  Social summary generated: Social_Summary_2026-03-07.md
+2026-03-08 01:31:49,820  [INFO    ]  Next cycle in 21600s ...
+2026-03-08 01:32:00,201  [INFO    ]  ==============================================================
+2026-03-08 01:32:00,239  [INFO    ]    Accounting Watcher — Gold Tier
+2026-03-08 01:32:00,288  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-08 01:32:01,074  [INFO    ]    Odoo URL  : http://localhost:8069
+2026-03-08 01:32:01,075  [INFO    ]    DRY_RUN   : True
+2026-03-08 01:32:01,075  [INFO    ]  ==============================================================
+2026-03-08 01:32:01,081  [INFO    ]  Starting accounting check for 3/2026
+2026-03-08 01:32:01,081  [INFO    ]  Revenue: income=$8450.00, expenses=$3200.00, net=$5250.00
+2026-03-08 01:32:01,081  [INFO    ]  Expenses total: $3200.00
+2026-03-08 01:32:01,082  [INFO    ]  Overdue invoices: 2
+2026-03-08 01:32:01,086  [INFO    ]  Current_Month.md updated
+2026-03-08 01:32:01,102  [INFO    ]  Dashboard updated with accounting data
+2026-03-08 01:32:01,135  [INFO    ]  Accounting check complete
+2026-03-08 01:32:01,135  [INFO    ]  Single pass complete.
+2026-03-08 02:00:05,781  [INFO    ]  ==============================================================
+2026-03-08 02:00:05,782  [INFO    ]    Twitter Watcher — Gold Tier
+2026-03-08 02:00:05,782  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-08 02:00:05,783  [INFO    ]    DRY_RUN   : True
+2026-03-08 02:00:05,783  [INFO    ]    Poll      : every 7200s (2h)
+2026-03-08 02:00:05,785  [INFO    ]    Keywords  : 20 urgency keywords loaded
+2026-03-08 02:00:05,786  [INFO    ]  ==============================================================
+2026-03-08 02:00:05,786  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-08 02:00:05,790  [INFO    ]  [DRY_RUN] Generating sample mention data for testing
+2026-03-08 02:00:05,791  [INFO    ]  Fetched 3 mentions
+2026-03-08 02:00:05,791  [INFO    ]  [DRY_RUN] Generating sample DM data for testing
+2026-03-08 02:00:05,791  [INFO    ]  Fetched 1 DMs
+2026-03-08 02:00:05,797  [INFO    ]  Twitter summary generated: Twitter_Summary_2026-03-07.md
+2026-03-08 02:00:05,851  [INFO    ]  Next cycle in 7200s ...
+2026-03-08 02:14:22,089  [WARNING ]  Attempt 1/3 failed (Simulated fail #1). Retrying in 0s … [test_retry]
+2026-03-08 02:14:22,221  [WARNING ]  Attempt 2/3 failed (Simulated fail #2). Retrying in 0s … [test_retry]
+2026-03-08 02:14:22,355  [INFO    ]  Retry succeeded on attempt 3/3: test_retry
+2026-03-08 02:14:22,356  [WARNING ]  Error [DATA_ERROR] strategy=quarantine  context='test quarantine'  file=TEST_BAD_FILE.md
+2026-03-08 02:14:22,358  [INFO    ]  File quarantined: TEST_BAD_FILE.md → TEST_BAD_FILE.md
+2026-03-08 02:14:22,553  [WARNING ]  Error [LOGIC_ERROR] strategy=review  context='test logic error'  file=TEST_LOGIC_ERROR.md
+2026-03-08 02:14:22,559  [INFO    ]  File moved to Review: TEST_LOGIC_ERROR.md → TEST_LOGIC_ERROR.md
+2026-03-08 02:14:22,677  [WARNING ]  Error [AUTH_ERROR] strategy=pause  context='Gmail token expired'  file=—
+2026-03-08 02:14:22,681  [WARNING ]  AUTH alert written: ALERT_AUTH_20260307_211422.md
+2026-03-08 02:19:15,319  [INFO    ]  [DRY_RUN] Would post to Facebook: "This is a test post for Gold Tier validation..."
+2026-03-08 02:19:15,323  [INFO    ]  [DRY_RUN] Would post to Instagram: "Test Instagram post..."
+2026-03-08 02:19:15,433  [INFO    ]  Draft created: DRAFT_facebook_20260307_211915.md
+2026-03-08 02:19:15,434  [INFO    ]  Approval request created: SOCIAL_facebook_20260307_211915.md
+2026-03-08 02:19:15,651  [WARNING ]  Instagram posts require an image — approval will note this
+2026-03-08 02:19:15,653  [INFO    ]  Draft created: DRAFT_both_20260307_211915.md
+2026-03-08 02:19:15,654  [INFO    ]  Approval request created: SOCIAL_both_20260307_211915.md
+2026-03-08 02:24:59,963  [INFO    ]  [DRY_RUN] Would tweet: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+2026-03-08 02:24:59,967  [INFO    ]  [DRY_RUN] Would tweet: "Gold Tier testing complete\! #AI #Automation"
+2026-03-08 02:24:59,993  [INFO    ]  [DRY_RUN] Would post thread of 3 tweets
+2026-03-08 02:24:59,993  [INFO    ]    [1/3] Tweet 1: Gold Tier is complete
+2026-03-08 02:24:59,994  [INFO    ]    [2/3] Tweet 2: 107/107 tests passing
+2026-03-08 02:24:59,994  [INFO    ]    [3/3] Tweet 3: Moving to Platinum now
+2026-03-08 02:25:00,046  [INFO    ]  Draft created: DRAFT_TWITTER_20260307_212500.md
+2026-03-08 02:25:00,047  [INFO    ]  Approval request created: TWITTER_20260307_212500.md
+2026-03-09 02:46:10,499  [WARNING ]  Attempt 1/3 failed (network error). Retrying in 5s … [test retry]
+2026-03-09 02:46:15,502  [WARNING ]  Attempt 2/3 failed (network error). Retrying in 15s … [test retry]
+2026-03-09 02:46:30,503  [ERROR   ]  All 3 attempts failed for 'test retry': network error
+2026-03-09 02:46:30,505  [WARNING ]  Error [TRANSIENT] strategy=retry  context='All 3 retries exhausted: network error'  file=—
+2026-03-09 02:46:30,506  [INFO    ]  RETRY strategy — caller should use with_retry() for backoff
+2026-03-09 02:46:30,563  [WARNING ]  Error [DATA_ERROR] strategy=quarantine  context='malformed data'  file=TEST_QUARANTINE_FILE.md
+2026-03-09 02:46:30,566  [INFO    ]  File quarantined: TEST_QUARANTINE_FILE.md → TEST_QUARANTINE_FILE.md
+2026-03-09 02:46:30,644  [WARNING ]  Error [LOGIC_ERROR] strategy=review  context='logic error test'  file=TEST_REVIEW_FILE.md
+2026-03-09 02:46:30,645  [INFO    ]  File moved to Review: TEST_REVIEW_FILE.md → TEST_REVIEW_FILE.md
+2026-03-09 02:46:30,715  [WARNING ]  Error [AUTH_ERROR] strategy=pause  context='credentials expired'  file=—
+2026-03-09 02:46:30,723  [WARNING ]  AUTH alert written: ALERT_AUTH_20260308_214630.md
+2026-03-09 02:47:14,631  [INFO    ]  [DRY_RUN] Would post to Facebook: "Test post for Gold deep test..."
+2026-03-09 02:47:14,709  [INFO    ]  [DRY_RUN] Would post to Instagram: "Test caption..."
+2026-03-09 02:47:14,808  [INFO    ]  Draft created: DRAFT_facebook_20260308_214714.md
+2026-03-09 02:47:14,809  [INFO    ]  Approval request created: SOCIAL_facebook_20260308_214714.md
+2026-03-09 02:47:15,130  [WARNING ]  Instagram posts require an image — approval will note this
+2026-03-09 02:47:15,131  [INFO    ]  Draft created: DRAFT_both_20260308_214715.md
+2026-03-09 02:47:15,132  [INFO    ]  Approval request created: SOCIAL_both_20260308_214715.md
+2026-03-09 02:50:51,321  [INFO    ]  [DRY_RUN] Would tweet: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+2026-03-09 02:50:51,325  [INFO    ]  [DRY_RUN] Would tweet: "Hello from Gold deep test\!"
+2026-03-09 02:50:51,378  [INFO    ]  [DRY_RUN] Would post thread of 3 tweets
+2026-03-09 02:50:51,378  [INFO    ]    [1/3] Tweet 1 of 3
+2026-03-09 02:50:51,378  [INFO    ]    [2/3] Tweet 2 of 3
+2026-03-09 02:50:51,379  [INFO    ]    [3/3] Tweet 3 of 3
+2026-03-09 02:50:51,430  [INFO    ]  Draft created: DRAFT_TWITTER_20260308_215051.md
+2026-03-09 02:50:51,431  [INFO    ]  Approval request created: TWITTER_20260308_215051.md
+2026-03-09 03:06:50,673  [INFO    ]  ==============================================================
+2026-03-09 03:06:50,683  [INFO    ]    Social Monitor — Gold Tier
+2026-03-09 03:06:50,683  [INFO    ]    Vault       : D:\AI_Employee_Vault
+2026-03-09 03:06:50,684  [INFO    ]    Social Queue: D:\AI_Employee_Vault\Social_Queue
+2026-03-09 03:06:50,684  [INFO    ]    DRY_RUN     : True
+2026-03-09 03:06:50,685  [INFO    ]    Poll        : every 21600s (6h)
+2026-03-09 03:06:50,685  [INFO    ]  ==============================================================
+2026-03-09 03:06:50,685  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-09 03:06:50,698  [INFO    ]  Executed 0 approved post(s)
+2026-03-09 03:06:50,704  [INFO    ]  Social summary generated: Social_Summary_2026-03-08.md
+2026-03-09 03:06:50,710  [INFO    ]  Next cycle in 21600s ...
+2026-03-09 03:06:50,883  [INFO    ]  ==============================================================
+2026-03-09 03:06:50,884  [INFO    ]    Twitter Watcher — Gold Tier
+2026-03-09 03:06:50,884  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-09 03:06:50,884  [INFO    ]    DRY_RUN   : True
+2026-03-09 03:06:50,884  [INFO    ]    Poll      : every 7200s (2h)
+2026-03-09 03:06:50,888  [INFO    ]    Keywords  : 20 urgency keywords loaded
+2026-03-09 03:06:50,888  [INFO    ]  ==============================================================
+2026-03-09 03:06:50,888  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-09 03:06:50,895  [INFO    ]  [DRY_RUN] Generating sample mention data for testing
+2026-03-09 03:06:50,897  [INFO    ]  Fetched 3 mentions
+2026-03-09 03:06:50,899  [INFO    ]  [DRY_RUN] Generating sample DM data for testing
+2026-03-09 03:06:50,900  [INFO    ]  Fetched 1 DMs
+2026-03-09 03:06:50,903  [WARNING ]  Urgent mention flagged: TWITTER_MENTION_sample_002.md (keywords: ['asap', 'urgent'])
+2026-03-09 03:06:50,944  [WARNING ]  Flagged 1 urgent mention(s)
+2026-03-09 03:06:50,949  [INFO    ]  Twitter summary generated: Twitter_Summary_2026-03-08.md
+2026-03-09 03:06:51,046  [INFO    ]  Next cycle in 7200s ...
+2026-03-09 04:00:00,709  [INFO    ]  ==============================================================
+2026-03-09 04:00:00,710  [INFO    ]    Twitter Watcher — Gold Tier
+2026-03-09 04:00:00,710  [INFO    ]    Vault     : D:\AI_Employee_Vault
+2026-03-09 04:00:00,710  [INFO    ]    DRY_RUN   : True
+2026-03-09 04:00:00,710  [INFO    ]    Poll      : every 7200s (2h)
+2026-03-09 04:00:00,712  [INFO    ]    Keywords  : 20 urgency keywords loaded
+2026-03-09 04:00:00,712  [INFO    ]  ==============================================================
+2026-03-09 04:00:00,712  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-09 04:00:00,714  [INFO    ]  [DRY_RUN] Generating sample mention data for testing
+2026-03-09 04:00:00,715  [INFO    ]  Fetched 3 mentions
+2026-03-09 04:00:00,715  [INFO    ]  [DRY_RUN] Generating sample DM data for testing
+2026-03-09 04:00:00,715  [INFO    ]  Fetched 1 DMs
+2026-03-09 04:00:00,718  [INFO    ]  Twitter summary generated: Twitter_Summary_2026-03-08.md
+2026-03-09 04:00:00,734  [INFO    ]  Next cycle in 7200s ...

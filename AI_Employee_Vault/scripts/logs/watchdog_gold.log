@@ -1,0 +1,823 @@
+2026-03-06 13:35:59,393  [INFO    ]  ==============================================================
+2026-03-06 13:35:59,394  [INFO    ]    Gold Tier Watchdog — PM2 Process Monitor
+2026-03-06 13:35:59,394  [INFO    ]    Vault          : D:\AI_Employee_Vault
+2026-03-06 13:35:59,394  [INFO    ]    Processes      : file-watcher, gmail-watcher, approval-gate, approval-watcher, domain-router
+2026-03-06 13:35:59,395  [INFO    ]    Poll interval  : 60s
+2026-03-06 13:35:59,395  [INFO    ]    Crash threshold: 3 restarts in 600s
+2026-03-06 13:35:59,395  [INFO    ]  ==============================================================
+2026-03-06 13:35:59,395  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-06 13:36:02,499  [INFO    ]  System_Status.md updated
+2026-03-06 13:36:02,499  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:37:03,771  [INFO    ]  System_Status.md updated
+2026-03-06 13:37:03,772  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:38:05,149  [INFO    ]  System_Status.md updated
+2026-03-06 13:38:05,150  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:39:06,448  [INFO    ]  System_Status.md updated
+2026-03-06 13:39:06,450  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:40:08,830  [INFO    ]  System_Status.md updated
+2026-03-06 13:40:08,830  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:41:09,939  [INFO    ]  System_Status.md updated
+2026-03-06 13:41:09,939  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:42:11,104  [INFO    ]  System_Status.md updated
+2026-03-06 13:42:11,105  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:43:12,390  [INFO    ]  System_Status.md updated
+2026-03-06 13:43:12,390  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:44:13,755  [INFO    ]  System_Status.md updated
+2026-03-06 13:44:13,755  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:45:14,813  [INFO    ]  System_Status.md updated
+2026-03-06 13:45:14,813  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:46:15,964  [INFO    ]  System_Status.md updated
+2026-03-06 13:46:15,964  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:47:16,918  [INFO    ]  System_Status.md updated
+2026-03-06 13:47:16,918  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:48:17,973  [INFO    ]  System_Status.md updated
+2026-03-06 13:48:17,973  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:49:18,884  [INFO    ]  System_Status.md updated
+2026-03-06 13:49:18,885  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 13:50:19,903  [INFO    ]  System_Status.md updated
+2026-03-06 13:50:19,903  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:00:40,173  [INFO    ]  System_Status.md updated
+2026-03-06 14:00:40,174  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:01:42,425  [INFO    ]  System_Status.md updated
+2026-03-06 14:01:42,426  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:02:43,674  [INFO    ]  System_Status.md updated
+2026-03-06 14:02:43,674  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:03:45,709  [INFO    ]  System_Status.md updated
+2026-03-06 14:03:45,710  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:04:47,773  [INFO    ]  System_Status.md updated
+2026-03-06 14:04:47,774  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:05:50,760  [INFO    ]  System_Status.md updated
+2026-03-06 14:05:50,761  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:06:53,859  [INFO    ]  System_Status.md updated
+2026-03-06 14:06:53,860  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:07:55,530  [INFO    ]  System_Status.md updated
+2026-03-06 14:07:55,530  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:08:57,491  [INFO    ]  System_Status.md updated
+2026-03-06 14:08:57,491  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:09:58,773  [INFO    ]  System_Status.md updated
+2026-03-06 14:09:58,773  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:11:00,481  [INFO    ]  System_Status.md updated
+2026-03-06 14:11:00,481  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:12:01,632  [INFO    ]  System_Status.md updated
+2026-03-06 14:12:01,632  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:13:02,781  [INFO    ]  System_Status.md updated
+2026-03-06 14:13:02,782  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:14:03,822  [INFO    ]  System_Status.md updated
+2026-03-06 14:14:03,822  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:15:04,709  [INFO    ]  System_Status.md updated
+2026-03-06 14:15:04,709  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:16:06,011  [INFO    ]  System_Status.md updated
+2026-03-06 14:16:06,012  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:17:07,594  [INFO    ]  System_Status.md updated
+2026-03-06 14:17:07,594  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:23:58,004  [INFO    ]  System_Status.md updated
+2026-03-06 14:23:58,005  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:24:58,980  [INFO    ]  System_Status.md updated
+2026-03-06 14:24:58,981  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:25:59,954  [INFO    ]  System_Status.md updated
+2026-03-06 14:25:59,954  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:27:00,907  [INFO    ]  System_Status.md updated
+2026-03-06 14:27:00,908  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:28:02,203  [INFO    ]  System_Status.md updated
+2026-03-06 14:28:02,204  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:29:03,173  [INFO    ]  System_Status.md updated
+2026-03-06 14:29:03,173  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:30:04,140  [INFO    ]  System_Status.md updated
+2026-03-06 14:30:04,141  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:31:05,102  [INFO    ]  System_Status.md updated
+2026-03-06 14:31:05,102  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:32:06,039  [INFO    ]  System_Status.md updated
+2026-03-06 14:32:06,039  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:33:06,969  [INFO    ]  System_Status.md updated
+2026-03-06 14:33:06,970  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:34:08,021  [INFO    ]  System_Status.md updated
+2026-03-06 14:34:08,022  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:35:09,098  [INFO    ]  System_Status.md updated
+2026-03-06 14:35:09,098  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:40:00,717  [INFO    ]  System_Status.md updated
+2026-03-06 14:40:00,718  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:41:02,392  [INFO    ]  System_Status.md updated
+2026-03-06 14:41:02,393  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:42:03,518  [INFO    ]  System_Status.md updated
+2026-03-06 14:42:03,519  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:43:04,696  [INFO    ]  System_Status.md updated
+2026-03-06 14:43:04,696  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:44:05,739  [INFO    ]  System_Status.md updated
+2026-03-06 14:44:05,739  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:45:06,692  [INFO    ]  System_Status.md updated
+2026-03-06 14:45:06,693  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:46:07,642  [INFO    ]  System_Status.md updated
+2026-03-06 14:46:07,642  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:47:08,622  [INFO    ]  System_Status.md updated
+2026-03-06 14:47:08,623  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:48:09,666  [INFO    ]  System_Status.md updated
+2026-03-06 14:48:09,674  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:49:10,650  [INFO    ]  System_Status.md updated
+2026-03-06 14:49:10,650  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:50:12,465  [INFO    ]  System_Status.md updated
+2026-03-06 14:50:12,466  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:51:13,664  [INFO    ]  System_Status.md updated
+2026-03-06 14:51:13,664  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:52:14,734  [INFO    ]  System_Status.md updated
+2026-03-06 14:52:14,734  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:53:15,835  [INFO    ]  System_Status.md updated
+2026-03-06 14:53:15,835  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:54:19,524  [INFO    ]  System_Status.md updated
+2026-03-06 14:54:19,526  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:55:20,628  [INFO    ]  System_Status.md updated
+2026-03-06 14:55:20,629  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 14:56:21,705  [INFO    ]  System_Status.md updated
+2026-03-06 14:56:21,705  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:02:37,746  [INFO    ]  System_Status.md updated
+2026-03-06 15:02:37,747  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:03:39,609  [INFO    ]  System_Status.md updated
+2026-03-06 15:03:39,639  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:04:41,568  [INFO    ]  System_Status.md updated
+2026-03-06 15:04:41,569  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:05:44,127  [INFO    ]  System_Status.md updated
+2026-03-06 15:05:44,128  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:06:46,520  [INFO    ]  System_Status.md updated
+2026-03-06 15:06:46,521  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:07:48,992  [INFO    ]  System_Status.md updated
+2026-03-06 15:07:48,993  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:08:54,394  [INFO    ]  System_Status.md updated
+2026-03-06 15:08:54,394  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:09:55,673  [INFO    ]  System_Status.md updated
+2026-03-06 15:09:55,676  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:10:57,151  [INFO    ]  System_Status.md updated
+2026-03-06 15:10:57,151  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:11:59,454  [INFO    ]  System_Status.md updated
+2026-03-06 15:11:59,456  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:13:00,997  [INFO    ]  System_Status.md updated
+2026-03-06 15:13:00,997  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:14:02,343  [INFO    ]  System_Status.md updated
+2026-03-06 15:14:02,344  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:15:03,720  [INFO    ]  System_Status.md updated
+2026-03-06 15:15:03,722  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:16:07,666  [INFO    ]  System_Status.md updated
+2026-03-06 15:16:07,667  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:17:09,173  [INFO    ]  System_Status.md updated
+2026-03-06 15:17:09,174  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:18:11,165  [INFO    ]  System_Status.md updated
+2026-03-06 15:18:11,166  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:19:12,645  [INFO    ]  System_Status.md updated
+2026-03-06 15:19:12,646  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:20:13,815  [INFO    ]  System_Status.md updated
+2026-03-06 15:20:13,816  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:21:14,941  [INFO    ]  System_Status.md updated
+2026-03-06 15:21:14,942  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:22:16,099  [INFO    ]  System_Status.md updated
+2026-03-06 15:22:16,099  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:23:17,386  [INFO    ]  System_Status.md updated
+2026-03-06 15:23:17,387  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:24:18,545  [INFO    ]  System_Status.md updated
+2026-03-06 15:24:18,546  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:25:20,322  [INFO    ]  System_Status.md updated
+2026-03-06 15:25:20,323  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:26:22,809  [INFO    ]  System_Status.md updated
+2026-03-06 15:26:22,810  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:27:24,683  [INFO    ]  System_Status.md updated
+2026-03-06 15:27:24,684  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:28:26,197  [INFO    ]  System_Status.md updated
+2026-03-06 15:28:26,198  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:29:27,908  [INFO    ]  System_Status.md updated
+2026-03-06 15:29:27,910  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:30:29,419  [INFO    ]  System_Status.md updated
+2026-03-06 15:30:29,420  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:31:30,532  [INFO    ]  System_Status.md updated
+2026-03-06 15:31:30,532  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:32:31,705  [INFO    ]  System_Status.md updated
+2026-03-06 15:32:31,706  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:33:32,695  [INFO    ]  System_Status.md updated
+2026-03-06 15:33:32,695  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:34:33,769  [INFO    ]  System_Status.md updated
+2026-03-06 15:34:33,770  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:35:36,148  [INFO    ]  System_Status.md updated
+2026-03-06 15:35:36,149  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:36:37,160  [INFO    ]  System_Status.md updated
+2026-03-06 15:36:37,160  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:37:38,409  [INFO    ]  System_Status.md updated
+2026-03-06 15:37:38,410  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:38:39,597  [INFO    ]  System_Status.md updated
+2026-03-06 15:38:39,597  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:39:40,922  [INFO    ]  System_Status.md updated
+2026-03-06 15:39:40,923  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:40:42,331  [INFO    ]  System_Status.md updated
+2026-03-06 15:40:42,331  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:41:43,280  [INFO    ]  System_Status.md updated
+2026-03-06 15:41:43,281  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:42:44,588  [INFO    ]  System_Status.md updated
+2026-03-06 15:42:44,588  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:43:45,690  [INFO    ]  System_Status.md updated
+2026-03-06 15:43:45,691  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:44:46,822  [INFO    ]  System_Status.md updated
+2026-03-06 15:44:46,824  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:45:48,036  [INFO    ]  System_Status.md updated
+2026-03-06 15:45:48,037  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:46:49,159  [INFO    ]  System_Status.md updated
+2026-03-06 15:46:49,160  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:47:50,137  [INFO    ]  System_Status.md updated
+2026-03-06 15:47:50,137  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:48:51,185  [INFO    ]  System_Status.md updated
+2026-03-06 15:48:51,185  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 15:49:52,518  [INFO    ]  System_Status.md updated
+2026-03-06 15:49:52,518  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:33:24,813  [INFO    ]  System_Status.md updated
+2026-03-06 18:33:24,813  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:34:26,633  [INFO    ]  System_Status.md updated
+2026-03-06 18:34:26,635  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:35:28,474  [INFO    ]  System_Status.md updated
+2026-03-06 18:35:28,475  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:36:30,536  [INFO    ]  System_Status.md updated
+2026-03-06 18:36:30,537  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:37:31,615  [INFO    ]  System_Status.md updated
+2026-03-06 18:37:31,615  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:38:32,612  [INFO    ]  System_Status.md updated
+2026-03-06 18:38:32,613  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:39:33,642  [INFO    ]  System_Status.md updated
+2026-03-06 18:39:33,643  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:40:34,709  [INFO    ]  System_Status.md updated
+2026-03-06 18:40:34,709  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:41:36,207  [INFO    ]  System_Status.md updated
+2026-03-06 18:41:36,207  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:42:37,320  [INFO    ]  System_Status.md updated
+2026-03-06 18:42:37,320  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:43:38,514  [INFO    ]  System_Status.md updated
+2026-03-06 18:43:38,514  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:44:39,778  [INFO    ]  System_Status.md updated
+2026-03-06 18:44:39,778  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:45:41,341  [INFO    ]  System_Status.md updated
+2026-03-06 18:45:41,342  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:46:42,362  [INFO    ]  System_Status.md updated
+2026-03-06 18:46:42,362  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 18:47:43,594  [INFO    ]  System_Status.md updated
+2026-03-06 18:47:43,594  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:01:45,761  [INFO    ]  System_Status.md updated
+2026-03-06 19:01:45,761  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:02:48,588  [INFO    ]  System_Status.md updated
+2026-03-06 19:02:48,589  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:03:50,645  [INFO    ]  System_Status.md updated
+2026-03-06 19:03:50,647  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:04:51,859  [INFO    ]  System_Status.md updated
+2026-03-06 19:04:51,860  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:05:53,435  [INFO    ]  System_Status.md updated
+2026-03-06 19:05:53,436  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:06:55,613  [INFO    ]  System_Status.md updated
+2026-03-06 19:06:55,614  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:07:57,254  [INFO    ]  System_Status.md updated
+2026-03-06 19:07:57,254  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:08:59,620  [INFO    ]  System_Status.md updated
+2026-03-06 19:08:59,621  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:10:01,781  [INFO    ]  System_Status.md updated
+2026-03-06 19:10:01,781  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:11:02,961  [INFO    ]  System_Status.md updated
+2026-03-06 19:11:02,961  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:12:04,216  [INFO    ]  System_Status.md updated
+2026-03-06 19:12:04,217  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:13:05,427  [INFO    ]  System_Status.md updated
+2026-03-06 19:13:05,428  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:14:06,699  [INFO    ]  System_Status.md updated
+2026-03-06 19:14:06,699  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:15:07,941  [INFO    ]  System_Status.md updated
+2026-03-06 19:15:07,942  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:16:09,346  [INFO    ]  System_Status.md updated
+2026-03-06 19:16:09,346  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:17:10,693  [INFO    ]  System_Status.md updated
+2026-03-06 19:17:10,694  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:18:11,890  [INFO    ]  System_Status.md updated
+2026-03-06 19:18:11,891  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:19:12,922  [INFO    ]  System_Status.md updated
+2026-03-06 19:19:12,922  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:20:13,960  [INFO    ]  System_Status.md updated
+2026-03-06 19:20:13,960  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:21:15,120  [INFO    ]  System_Status.md updated
+2026-03-06 19:21:15,120  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:22:17,275  [INFO    ]  System_Status.md updated
+2026-03-06 19:22:17,275  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:23:19,008  [INFO    ]  System_Status.md updated
+2026-03-06 19:23:19,008  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:24:20,343  [INFO    ]  System_Status.md updated
+2026-03-06 19:24:20,344  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:25:23,082  [INFO    ]  System_Status.md updated
+2026-03-06 19:25:23,083  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:26:24,266  [INFO    ]  System_Status.md updated
+2026-03-06 19:26:24,267  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:27:25,430  [INFO    ]  System_Status.md updated
+2026-03-06 19:27:25,430  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:28:26,568  [INFO    ]  System_Status.md updated
+2026-03-06 19:28:26,569  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:29:27,652  [INFO    ]  System_Status.md updated
+2026-03-06 19:29:27,653  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:30:28,771  [INFO    ]  System_Status.md updated
+2026-03-06 19:30:28,771  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:31:30,556  [INFO    ]  System_Status.md updated
+2026-03-06 19:31:30,557  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:32:33,031  [INFO    ]  System_Status.md updated
+2026-03-06 19:32:33,032  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:33:34,291  [INFO    ]  System_Status.md updated
+2026-03-06 19:33:34,293  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:34:35,279  [INFO    ]  System_Status.md updated
+2026-03-06 19:34:35,280  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:35:36,213  [INFO    ]  System_Status.md updated
+2026-03-06 19:35:36,213  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:36:37,126  [INFO    ]  System_Status.md updated
+2026-03-06 19:36:37,127  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:37:38,221  [INFO    ]  System_Status.md updated
+2026-03-06 19:37:38,222  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:38:39,340  [INFO    ]  System_Status.md updated
+2026-03-06 19:38:39,342  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:39:40,667  [INFO    ]  System_Status.md updated
+2026-03-06 19:39:40,667  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:40:41,961  [INFO    ]  System_Status.md updated
+2026-03-06 19:40:41,962  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:41:43,421  [INFO    ]  System_Status.md updated
+2026-03-06 19:41:43,422  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:42:44,272  [INFO    ]  System_Status.md updated
+2026-03-06 19:42:44,272  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:57:17,808  [INFO    ]  System_Status.md updated
+2026-03-06 19:57:17,808  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:58:19,412  [INFO    ]  System_Status.md updated
+2026-03-06 19:58:19,412  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 19:59:21,841  [INFO    ]  System_Status.md updated
+2026-03-06 19:59:21,842  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:00:23,619  [INFO    ]  System_Status.md updated
+2026-03-06 20:00:23,620  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:01:24,966  [INFO    ]  System_Status.md updated
+2026-03-06 20:01:24,966  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:02:26,679  [INFO    ]  System_Status.md updated
+2026-03-06 20:02:26,679  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:03:28,076  [INFO    ]  System_Status.md updated
+2026-03-06 20:03:28,077  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:04:29,233  [INFO    ]  System_Status.md updated
+2026-03-06 20:04:29,234  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:05:32,805  [INFO    ]  System_Status.md updated
+2026-03-06 20:05:32,805  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:06:35,423  [INFO    ]  System_Status.md updated
+2026-03-06 20:06:35,424  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:07:36,551  [INFO    ]  System_Status.md updated
+2026-03-06 20:07:36,553  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:08:37,777  [INFO    ]  System_Status.md updated
+2026-03-06 20:08:37,778  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:09:39,054  [INFO    ]  System_Status.md updated
+2026-03-06 20:09:39,054  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:10:42,127  [INFO    ]  System_Status.md updated
+2026-03-06 20:10:42,127  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:11:45,972  [INFO    ]  System_Status.md updated
+2026-03-06 20:11:45,974  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:12:48,999  [INFO    ]  System_Status.md updated
+2026-03-06 20:12:49,020  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:13:51,215  [INFO    ]  System_Status.md updated
+2026-03-06 20:13:51,216  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:14:56,567  [INFO    ]  System_Status.md updated
+2026-03-06 20:14:56,567  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:15:59,538  [INFO    ]  System_Status.md updated
+2026-03-06 20:15:59,540  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:17:01,118  [INFO    ]  System_Status.md updated
+2026-03-06 20:17:01,119  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:18:03,477  [INFO    ]  System_Status.md updated
+2026-03-06 20:18:03,478  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:19:06,827  [INFO    ]  System_Status.md updated
+2026-03-06 20:19:06,827  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:20:08,860  [INFO    ]  System_Status.md updated
+2026-03-06 20:20:08,860  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:21:10,066  [INFO    ]  System_Status.md updated
+2026-03-06 20:21:10,066  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:22:11,309  [INFO    ]  System_Status.md updated
+2026-03-06 20:22:11,309  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:23:12,766  [INFO    ]  System_Status.md updated
+2026-03-06 20:23:12,766  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:24:16,971  [INFO    ]  System_Status.md updated
+2026-03-06 20:24:16,971  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:25:19,239  [INFO    ]  System_Status.md updated
+2026-03-06 20:25:19,239  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:26:20,179  [INFO    ]  System_Status.md updated
+2026-03-06 20:26:20,180  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:27:21,153  [INFO    ]  System_Status.md updated
+2026-03-06 20:27:21,153  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:28:22,322  [INFO    ]  System_Status.md updated
+2026-03-06 20:28:22,323  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:29:23,436  [INFO    ]  System_Status.md updated
+2026-03-06 20:29:23,438  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:30:24,663  [INFO    ]  System_Status.md updated
+2026-03-06 20:30:24,664  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:31:25,752  [INFO    ]  System_Status.md updated
+2026-03-06 20:31:25,752  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:32:26,809  [INFO    ]  System_Status.md updated
+2026-03-06 20:32:26,809  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:33:27,841  [INFO    ]  System_Status.md updated
+2026-03-06 20:33:27,841  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:34:28,901  [INFO    ]  System_Status.md updated
+2026-03-06 20:34:28,901  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:35:29,853  [INFO    ]  System_Status.md updated
+2026-03-06 20:35:29,853  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:36:31,009  [INFO    ]  System_Status.md updated
+2026-03-06 20:36:31,010  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:37:32,271  [INFO    ]  System_Status.md updated
+2026-03-06 20:37:32,271  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:38:33,642  [INFO    ]  System_Status.md updated
+2026-03-06 20:38:33,643  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:39:35,039  [INFO    ]  System_Status.md updated
+2026-03-06 20:39:35,039  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:40:36,154  [INFO    ]  System_Status.md updated
+2026-03-06 20:40:36,154  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:41:37,295  [INFO    ]  System_Status.md updated
+2026-03-06 20:41:37,296  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:42:38,412  [INFO    ]  System_Status.md updated
+2026-03-06 20:42:38,413  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:50:34,032  [INFO    ]  System_Status.md updated
+2026-03-06 20:50:34,033  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:51:35,798  [INFO    ]  System_Status.md updated
+2026-03-06 20:51:35,799  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:52:37,215  [INFO    ]  System_Status.md updated
+2026-03-06 20:52:37,216  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:53:39,530  [INFO    ]  System_Status.md updated
+2026-03-06 20:53:39,530  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:54:40,988  [INFO    ]  System_Status.md updated
+2026-03-06 20:54:40,991  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:55:42,880  [INFO    ]  System_Status.md updated
+2026-03-06 20:55:42,881  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:56:44,117  [INFO    ]  System_Status.md updated
+2026-03-06 20:56:44,118  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:57:45,540  [INFO    ]  System_Status.md updated
+2026-03-06 20:57:45,551  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:58:47,689  [INFO    ]  System_Status.md updated
+2026-03-06 20:58:47,690  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-06 20:59:48,827  [INFO    ]  System_Status.md updated
+2026-03-06 20:59:48,832  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-07 22:56:10,968  [INFO    ]  System_Status.md updated
+2026-03-07 22:56:10,969  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-07 22:57:13,974  [INFO    ]  System_Status.md updated
+2026-03-07 22:57:13,975  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-07 22:58:15,611  [INFO    ]  System_Status.md updated
+2026-03-07 22:58:15,613  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-07 22:59:17,882  [INFO    ]  System_Status.md updated
+2026-03-07 22:59:17,882  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:31:53,765  [INFO    ]  System_Status.md updated
+2026-03-08 01:31:53,765  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:32:56,319  [INFO    ]  System_Status.md updated
+2026-03-08 01:32:56,321  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:33:57,638  [INFO    ]  System_Status.md updated
+2026-03-08 01:33:57,639  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:34:59,852  [INFO    ]  System_Status.md updated
+2026-03-08 01:34:59,853  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:36:14,355  [INFO    ]  System_Status.md updated
+2026-03-08 01:36:14,355  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:37:16,489  [INFO    ]  System_Status.md updated
+2026-03-08 01:37:16,489  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:38:28,072  [INFO    ]  System_Status.md updated
+2026-03-08 01:38:28,073  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:39:40,215  [INFO    ]  System_Status.md updated
+2026-03-08 01:39:40,215  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:40:55,775  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 01:40:55,791  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 01:40:55,791  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 01:41:58,253  [INFO    ]  System_Status.md updated
+2026-03-08 01:41:58,258  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:42:59,561  [INFO    ]  System_Status.md updated
+2026-03-08 01:42:59,561  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:44:00,587  [INFO    ]  System_Status.md updated
+2026-03-08 01:44:00,588  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:45:01,552  [INFO    ]  System_Status.md updated
+2026-03-08 01:45:01,553  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:46:13,665  [INFO    ]  System_Status.md updated
+2026-03-08 01:46:13,666  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:47:22,611  [INFO    ]  System_Status.md updated
+2026-03-08 01:47:22,611  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:48:40,467  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 01:48:40,468  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 01:48:40,469  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 01:50:05,137  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 01:50:05,138  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 01:50:05,138  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 01:51:26,303  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 01:51:26,303  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 01:51:26,303  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 01:52:35,105  [INFO    ]  System_Status.md updated
+2026-03-08 01:52:35,107  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:53:48,707  [INFO    ]  System_Status.md updated
+2026-03-08 01:53:48,707  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:55:15,476  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 01:55:15,477  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 01:55:15,477  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 01:56:30,889  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 01:56:30,890  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 01:56:30,891  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 01:57:34,187  [INFO    ]  System_Status.md updated
+2026-03-08 01:57:34,188  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:58:43,966  [INFO    ]  System_Status.md updated
+2026-03-08 01:58:43,966  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 01:59:52,923  [INFO    ]  System_Status.md updated
+2026-03-08 01:59:52,924  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:01:02,527  [INFO    ]  System_Status.md updated
+2026-03-08 02:01:02,528  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:02:05,693  [INFO    ]  System_Status.md updated
+2026-03-08 02:02:05,694  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:03:15,759  [INFO    ]  System_Status.md updated
+2026-03-08 02:03:15,763  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:04:19,670  [INFO    ]  System_Status.md updated
+2026-03-08 02:04:19,670  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:05:25,530  [INFO    ]  System_Status.md updated
+2026-03-08 02:05:25,531  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:06:36,421  [INFO    ]  System_Status.md updated
+2026-03-08 02:06:36,422  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:07:46,367  [INFO    ]  System_Status.md updated
+2026-03-08 02:07:46,367  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:08:56,189  [INFO    ]  System_Status.md updated
+2026-03-08 02:08:56,189  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:10:01,757  [INFO    ]  System_Status.md updated
+2026-03-08 02:10:01,759  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:11:03,561  [ERROR   ]  pm2 jlist failed: 
+2026-03-08 02:11:03,578  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 02:11:03,578  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 02:12:06,334  [INFO    ]  System_Status.md updated
+2026-03-08 02:12:06,335  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:13:12,984  [INFO    ]  System_Status.md updated
+2026-03-08 02:13:12,985  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:14:23,906  [INFO    ]  System_Status.md updated
+2026-03-08 02:14:23,906  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:15:27,106  [INFO    ]  System_Status.md updated
+2026-03-08 02:15:27,107  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:16:32,369  [INFO    ]  System_Status.md updated
+2026-03-08 02:16:32,369  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:17:34,798  [INFO    ]  System_Status.md updated
+2026-03-08 02:17:34,803  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:18:36,678  [INFO    ]  System_Status.md updated
+2026-03-08 02:18:36,679  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:19:37,881  [INFO    ]  System_Status.md updated
+2026-03-08 02:19:37,882  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:20:39,868  [INFO    ]  System_Status.md updated
+2026-03-08 02:20:39,868  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:21:41,262  [INFO    ]  System_Status.md updated
+2026-03-08 02:21:41,262  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:22:42,788  [INFO    ]  System_Status.md updated
+2026-03-08 02:22:42,788  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:23:44,654  [INFO    ]  System_Status.md updated
+2026-03-08 02:23:44,655  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:24:49,666  [INFO    ]  System_Status.md updated
+2026-03-08 02:24:49,666  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:25:52,167  [INFO    ]  System_Status.md updated
+2026-03-08 02:25:52,167  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:26:55,953  [INFO    ]  System_Status.md updated
+2026-03-08 02:26:55,954  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:27:57,125  [INFO    ]  System_Status.md updated
+2026-03-08 02:27:57,126  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:28:59,788  [INFO    ]  System_Status.md updated
+2026-03-08 02:28:59,789  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:30:08,748  [INFO    ]  System_Status.md updated
+2026-03-08 02:30:08,749  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:31:24,930  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 02:31:24,935  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 02:31:24,935  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 02:32:42,120  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 02:32:42,120  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 02:32:42,121  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 02:33:48,832  [INFO    ]  System_Status.md updated
+2026-03-08 02:33:48,832  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:35:06,778  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 02:35:06,779  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 02:35:06,780  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 02:36:20,570  [INFO    ]  System_Status.md updated
+2026-03-08 02:36:20,571  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:37:31,847  [INFO    ]  System_Status.md updated
+2026-03-08 02:37:31,848  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:38:35,679  [INFO    ]  System_Status.md updated
+2026-03-08 02:38:35,680  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:39:40,994  [INFO    ]  System_Status.md updated
+2026-03-08 02:39:40,994  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:40:48,290  [INFO    ]  System_Status.md updated
+2026-03-08 02:40:48,291  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:41:52,546  [INFO    ]  System_Status.md updated
+2026-03-08 02:41:52,546  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:42:55,792  [INFO    ]  System_Status.md updated
+2026-03-08 02:42:55,793  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:44:00,287  [INFO    ]  System_Status.md updated
+2026-03-08 02:44:00,287  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:45:04,372  [INFO    ]  System_Status.md updated
+2026-03-08 02:45:04,372  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:46:08,879  [INFO    ]  System_Status.md updated
+2026-03-08 02:46:08,879  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:47:14,025  [INFO    ]  System_Status.md updated
+2026-03-08 02:47:14,026  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:48:17,505  [INFO    ]  System_Status.md updated
+2026-03-08 02:48:17,506  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:49:21,467  [INFO    ]  System_Status.md updated
+2026-03-08 02:49:21,467  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:50:25,855  [INFO    ]  System_Status.md updated
+2026-03-08 02:50:25,855  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:51:29,325  [INFO    ]  System_Status.md updated
+2026-03-08 02:51:29,326  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:52:33,095  [INFO    ]  System_Status.md updated
+2026-03-08 02:52:33,095  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:53:38,154  [INFO    ]  System_Status.md updated
+2026-03-08 02:53:38,154  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:54:41,713  [INFO    ]  System_Status.md updated
+2026-03-08 02:54:41,713  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:55:44,883  [INFO    ]  System_Status.md updated
+2026-03-08 02:55:44,884  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:56:48,504  [INFO    ]  System_Status.md updated
+2026-03-08 02:56:48,505  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:57:53,217  [INFO    ]  System_Status.md updated
+2026-03-08 02:57:53,218  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 02:58:58,086  [INFO    ]  System_Status.md updated
+2026-03-08 02:58:58,087  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:00:01,412  [INFO    ]  System_Status.md updated
+2026-03-08 03:00:01,412  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:01:03,979  [ERROR   ]  pm2 jlist returned invalid JSON: Expecting value: line 2 column 25 (char 25)
+2026-03-08 03:01:03,984  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 03:01:03,984  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 03:02:07,037  [INFO    ]  System_Status.md updated
+2026-03-08 03:02:07,037  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:03:09,341  [INFO    ]  System_Status.md updated
+2026-03-08 03:03:09,342  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:04:11,955  [INFO    ]  System_Status.md updated
+2026-03-08 03:04:11,956  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:05:27,081  [INFO    ]  System_Status.md updated
+2026-03-08 03:05:27,082  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:06:40,214  [INFO    ]  System_Status.md updated
+2026-03-08 03:06:40,214  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:07:51,166  [INFO    ]  System_Status.md updated
+2026-03-08 03:07:51,166  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:09:05,666  [INFO    ]  System_Status.md updated
+2026-03-08 03:09:05,666  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:10:15,557  [INFO    ]  System_Status.md updated
+2026-03-08 03:10:15,557  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:11:25,737  [INFO    ]  System_Status.md updated
+2026-03-08 03:11:25,738  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:12:43,548  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 03:12:43,548  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 03:12:43,548  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 03:13:53,809  [INFO    ]  System_Status.md updated
+2026-03-08 03:13:53,809  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:15:04,566  [INFO    ]  System_Status.md updated
+2026-03-08 03:15:04,566  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:16:20,189  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 03:16:20,190  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 03:16:20,190  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 03:17:32,676  [INFO    ]  System_Status.md updated
+2026-03-08 03:17:32,677  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:18:46,273  [INFO    ]  System_Status.md updated
+2026-03-08 03:18:46,274  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:20:05,028  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 03:20:05,028  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 03:20:05,028  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 03:21:18,879  [INFO    ]  System_Status.md updated
+2026-03-08 03:21:18,880  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:22:30,182  [INFO    ]  System_Status.md updated
+2026-03-08 03:22:30,182  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:23:44,779  [INFO    ]  System_Status.md updated
+2026-03-08 03:23:44,779  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:24:56,355  [INFO    ]  System_Status.md updated
+2026-03-08 03:24:56,356  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:26:08,104  [INFO    ]  System_Status.md updated
+2026-03-08 03:26:08,104  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:27:21,246  [INFO    ]  System_Status.md updated
+2026-03-08 03:27:21,246  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:28:33,515  [INFO    ]  System_Status.md updated
+2026-03-08 03:28:33,516  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:29:46,894  [INFO    ]  System_Status.md updated
+2026-03-08 03:29:46,894  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:31:02,246  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 03:31:02,247  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 03:31:02,247  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 03:32:14,360  [INFO    ]  System_Status.md updated
+2026-03-08 03:32:14,361  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:33:25,815  [ERROR   ]  pm2 jlist returned invalid JSON: Expecting value: line 2 column 25 (char 25)
+2026-03-08 03:33:25,816  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 03:33:25,816  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 03:34:35,405  [INFO    ]  System_Status.md updated
+2026-03-08 03:34:35,405  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:35:47,329  [INFO    ]  System_Status.md updated
+2026-03-08 03:35:47,330  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:36:59,987  [INFO    ]  System_Status.md updated
+2026-03-08 03:36:59,987  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:38:10,850  [INFO    ]  System_Status.md updated
+2026-03-08 03:38:10,850  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:39:28,017  [ERROR   ]  pm2 jlist error: Command 'pm2 jlist' timed out after 15 seconds
+2026-03-08 03:39:28,018  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-08 03:39:28,018  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-08 03:40:36,758  [INFO    ]  System_Status.md updated
+2026-03-08 03:40:36,759  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:41:47,781  [INFO    ]  System_Status.md updated
+2026-03-08 03:41:47,782  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-08 03:42:59,108  [INFO    ]  System_Status.md updated
+2026-03-08 03:42:59,108  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:06:49,876  [INFO    ]  ==============================================================
+2026-03-09 03:06:49,878  [INFO    ]    Gold Tier Watchdog — PM2 Process Monitor
+2026-03-09 03:06:49,878  [INFO    ]    Vault          : D:\AI_Employee_Vault
+2026-03-09 03:06:49,878  [INFO    ]    Processes      : file-watcher, gmail-watcher, approval-gate, approval-watcher, domain-router
+2026-03-09 03:06:49,879  [INFO    ]    Poll interval  : 60s
+2026-03-09 03:06:49,879  [INFO    ]    Crash threshold: 3 restarts in 600s
+2026-03-09 03:06:49,879  [INFO    ]  ==============================================================
+2026-03-09 03:06:49,879  [INFO    ]  Watch mode — press Ctrl+C to stop.
+2026-03-09 03:06:53,991  [INFO    ]  System_Status.md updated
+2026-03-09 03:06:53,992  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:07:55,337  [INFO    ]  System_Status.md updated
+2026-03-09 03:07:55,338  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:08:56,453  [INFO    ]  System_Status.md updated
+2026-03-09 03:08:56,453  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:09:57,684  [INFO    ]  System_Status.md updated
+2026-03-09 03:09:57,684  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:11:00,359  [INFO    ]  System_Status.md updated
+2026-03-09 03:11:00,359  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:12:02,161  [INFO    ]  System_Status.md updated
+2026-03-09 03:12:02,164  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:13:03,236  [INFO    ]  System_Status.md updated
+2026-03-09 03:13:03,236  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:14:05,347  [INFO    ]  System_Status.md updated
+2026-03-09 03:14:05,348  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:15:06,378  [INFO    ]  System_Status.md updated
+2026-03-09 03:15:06,379  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:16:08,388  [INFO    ]  System_Status.md updated
+2026-03-09 03:16:08,388  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:17:10,347  [INFO    ]  System_Status.md updated
+2026-03-09 03:17:10,348  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:18:11,399  [INFO    ]  System_Status.md updated
+2026-03-09 03:18:11,399  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:19:13,092  [INFO    ]  System_Status.md updated
+2026-03-09 03:19:13,093  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:20:14,162  [INFO    ]  System_Status.md updated
+2026-03-09 03:20:14,163  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:21:15,222  [INFO    ]  System_Status.md updated
+2026-03-09 03:21:15,222  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:22:16,277  [INFO    ]  System_Status.md updated
+2026-03-09 03:22:16,277  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:23:17,342  [INFO    ]  System_Status.md updated
+2026-03-09 03:23:17,343  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:24:18,368  [INFO    ]  System_Status.md updated
+2026-03-09 03:24:18,369  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:25:19,790  [INFO    ]  System_Status.md updated
+2026-03-09 03:25:19,790  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:26:24,833  [INFO    ]  System_Status.md updated
+2026-03-09 03:26:24,834  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:27:28,166  [INFO    ]  System_Status.md updated
+2026-03-09 03:27:28,166  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:28:29,817  [INFO    ]  System_Status.md updated
+2026-03-09 03:28:29,818  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:29:31,456  [INFO    ]  System_Status.md updated
+2026-03-09 03:29:31,456  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:30:33,722  [INFO    ]  System_Status.md updated
+2026-03-09 03:30:33,722  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:31:35,539  [INFO    ]  System_Status.md updated
+2026-03-09 03:31:35,539  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:32:36,597  [INFO    ]  System_Status.md updated
+2026-03-09 03:32:36,599  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:33:38,818  [INFO    ]  System_Status.md updated
+2026-03-09 03:33:38,819  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:34:39,883  [INFO    ]  System_Status.md updated
+2026-03-09 03:34:39,884  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:35:41,486  [INFO    ]  System_Status.md updated
+2026-03-09 03:35:41,487  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:36:42,978  [INFO    ]  System_Status.md updated
+2026-03-09 03:36:42,980  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:37:44,038  [INFO    ]  System_Status.md updated
+2026-03-09 03:37:44,039  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:38:45,965  [INFO    ]  System_Status.md updated
+2026-03-09 03:38:45,966  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:39:47,720  [INFO    ]  System_Status.md updated
+2026-03-09 03:39:47,720  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:40:49,312  [INFO    ]  System_Status.md updated
+2026-03-09 03:40:49,312  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:41:50,684  [INFO    ]  System_Status.md updated
+2026-03-09 03:41:50,684  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:42:51,856  [INFO    ]  System_Status.md updated
+2026-03-09 03:42:51,856  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:43:53,464  [INFO    ]  System_Status.md updated
+2026-03-09 03:43:53,465  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:44:55,677  [INFO    ]  System_Status.md updated
+2026-03-09 03:44:55,678  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:45:57,506  [INFO    ]  System_Status.md updated
+2026-03-09 03:45:57,506  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:46:59,130  [INFO    ]  System_Status.md updated
+2026-03-09 03:46:59,131  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:48:00,305  [INFO    ]  System_Status.md updated
+2026-03-09 03:48:00,305  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:49:01,676  [INFO    ]  System_Status.md updated
+2026-03-09 03:49:01,676  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:50:03,276  [INFO    ]  System_Status.md updated
+2026-03-09 03:50:03,277  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:51:04,685  [INFO    ]  System_Status.md updated
+2026-03-09 03:51:04,685  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:52:06,335  [INFO    ]  System_Status.md updated
+2026-03-09 03:52:06,335  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:53:07,868  [INFO    ]  System_Status.md updated
+2026-03-09 03:53:07,868  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:54:09,101  [INFO    ]  System_Status.md updated
+2026-03-09 03:54:09,101  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:55:09,867  [INFO    ]  System_Status.md updated
+2026-03-09 03:55:09,868  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:56:11,044  [INFO    ]  System_Status.md updated
+2026-03-09 03:56:11,045  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:57:11,950  [INFO    ]  System_Status.md updated
+2026-03-09 03:57:11,951  [INFO    ]  Check: 5/5 online, 0 restarted, 0 crash-loops
+2026-03-09 03:58:12,054  [ERROR   ]  pm2 jlist failed: 'pm2' is not recognized as an internal or external command,
+operable program or batch file.
+2026-03-09 03:58:12,063  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-09 03:58:12,063  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-09 03:59:12,185  [ERROR   ]  pm2 jlist failed: 'pm2' is not recognized as an internal or external command,
+operable program or batch file.
+2026-03-09 03:59:12,185  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-09 03:59:12,185  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
+2026-03-09 04:00:12,288  [ERROR   ]  pm2 jlist failed: 'pm2' is not recognized as an internal or external command,
+operable program or batch file.
+2026-03-09 04:00:12,289  [WARNING ]  No PM2 processes found or pm2 unavailable
+2026-03-09 04:00:12,289  [INFO    ]  Check: 0/0 online, 0 restarted, 0 crash-loops
